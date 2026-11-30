@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-12-01",
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "name": "appliance-repair-consultation",
+      "prompt": "Use case: photorealistic-natural. Create a wide 3:2 editorial photograph for a digital marketing agency article about appliance repair customer intake. A professional appliance repair technician in a plain cobalt work shirt standing beside an open stainless steel refrigerator, discussing an appliance issue with a homeowner in a tidy contemporary US kitchen; a small toolkit and a tablet displaying abstract, unreadable appointment fields nearby. Natural expressions, credible work clothing, no uniforms bearing a brand. Thoughtful human moment focused on diagnosis and clear communication, not posed stock-photo thumbs-up. Daylight, warm off-white and pale wood surfaces, restrained cobalt accents and a small lime-green detail to match a vibrant cobalt/citrus/cream web design. Realistic anatomy and appliances, polished editorial photography, calm framing with all essential subjects safely inside central 80%. No text, no logo, no badges, no stats, no watermark. This is an illustrative fictional scene, not evidence of a client project.",
+      "source": "C:/Users/Saika/.codex/generated_images/01a1e018-b752-7060-b4b7-c3e2cfa4343a/exec-a0b31caa-5c1b-4e82-8e1a-ff76404a15b7.png"
+    },
+    {
+      "name": "landscaping-project-consultation",
+      "prompt": "Use case: photorealistic-natural. Create a wide 3:2 high-end editorial photograph illustrating a landscaping company's project estimate for a US home-service marketing page. Landscape contractor, woman in a plain cobalt overshirt, and homeowner, man in neutral casual clothes, standing at the edge of a beautiful partially finished suburban stone patio, reviewing a single large landscape plan on a folding site table. Visible curved planting beds, grasses, lawn, a stack of stone pavers and contemporary modest house facade in soft background. Natural candid collaboration, realistic tools and anatomy, no branded clothing. Warm afternoon sun, textured materials, warm cream and green palette with subtle cobalt and citrus-yellow tools. Composition clearly communicates design/install project planning distinct from routine mowing. All essential subjects inside central 80%, no text or readable drawing labels, no logos, no badges, no graphs, no watermark. Fictional illustrative scene, not a claimed client project.",
+      "source": "C:/Users/Saika/.codex/generated_images/01a1e018-b752-7060-b4b7-c3e2cfa4343a/exec-d5e82272-ca5e-404c-b362-b0f5bb631883.png"
+    },
+    {
+      "name": "custom-home-project-story",
+      "prompt": "Use case: photorealistic-natural. Wide 3:2 polished architectural editorial photograph for a guide to custom-home-builder SEO. A fictional beautifully crafted contemporary American custom house with warm timber cladding, light limestone, generous glazed living room and covered outdoor terrace, seen from garden level at golden hour. Rich but tasteful landscaping; crisp material detail; thoughtful relationship between indoor space and site, not an extravagant castle. In foreground at lower right a small architect worktable with physical scale model and rolled drawings, unobtrusive, suggesting how a project story connects design decisions with a finished home. Warm cream tones, natural timber, verdant planting and subtle cobalt blue outdoor furniture. Believable construction and perspective, high-quality real-estate editorial composition, main house centered with no essential details cut off. No people, no text, no logos, no watermark, no statistics or badges. A fictional AI architectural concept, never a claimed built client project.",
+      "source": "C:/Users/Saika/.codex/generated_images/01a1e018-b752-7060-b4b7-c3e2cfa4343a/exec-96394dde-da29-4284-bc07-562f70d3c068.png"
+    }
+  ]
+}

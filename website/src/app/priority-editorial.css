@@ -10,6 +10,9 @@
 .priority-editorial-section+ .priority-editorial-section{border-top:1px solid #d8d2ca;padding-top:30px;margin-top:12px}
 .priority-editorial-section h2{margin-top:0;font-size:clamp(28px,3vw,39px);line-height:1.2}
 .priority-editorial-section h3{font-size:23px;letter-spacing:-.025em}
+.priority-editorial-section h2,#audit-offer-title{scroll-margin-top:120px}
+.priority-editorial-section table{display:block;overflow-x:auto;max-width:100%}
+.priority-editorial-section th,.priority-editorial-section td{min-width:155px;vertical-align:top}
 .priority-editorial-section p{max-width:76ch}
 .priority-editorial-section table{border-radius:16px;font-size:14px}
 .priority-editorial-section th{background:#d9ff58;color:#211d29}

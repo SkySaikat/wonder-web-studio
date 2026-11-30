@@ -23,7 +23,7 @@ export function MigratedGuide({entry}:{entry:MigratedEntry}) {
     featuredPath={presentation?entry.path:undefined}
     crumbs={[{label:entry.kind==='resources'?'Blog & guides':'Industry service guides',href:entry.kind==='resources'?'/resources/':'/solutions/'},{label:presentation?.serviceType||entry.title}]}>
    {presentation?<>
-    <div className="service-hero-actions"><BookCallButton service={presentation.service}>{presentation.action}</BookCallButton><Link className="text-link" href="/pricing/">Compare pricing</Link></div>
+    <div className="service-hero-actions"><a className="button" href="#audit-offer-title">{presentation.auditAction}<span aria-hidden="true">↗</span></a><Link className="text-link" href="/pricing/">Compare pricing</Link></div>
     <ul className="priority-highlights">{presentation.highlights.map(item=><li key={item}>{item}</li>)}</ul>
    </>:null}
    <div className="article-meta">
@@ -64,6 +64,6 @@ export function MigratedGuide({entry}:{entry:MigratedEntry}) {
     </div>
    </article>
   </div></section>
-  <AuditOffer context={`${entry.path} ${entry.title}`}/>
+  <AuditOffer context={`${entry.path} ${entry.title}`} heading={presentation?.auditTitle}/>
  </>;
 }

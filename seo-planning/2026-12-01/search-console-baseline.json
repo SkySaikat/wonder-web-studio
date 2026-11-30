@@ -1,0 +1,476 @@
+{
+  "retrievedAt": "2026-12-01",
+  "market": "USA",
+  "type": "web",
+  "startDate": "2026-11-01",
+  "endDate": "2026-11-28",
+  "source": "OpenSEO Google Search Console",
+  "pages": [
+    {
+      "keys": [
+        "https://www.wonderwebstudio.com/resources/custom-home-builder-seo-tips/"
+      ],
+      "clicks": 0,
+      "impressions": 327,
+      "ctr": 0,
+      "position": 38.6
+    },
+    {
+      "keys": [
+        "https://www.wonderwebstudio.com/solutions/appliance-repair-marketing/"
+      ],
+      "clicks": 0,
+      "impressions": 103,
+      "ctr": 0,
+      "position": 38.7
+    },
+    {
+      "keys": [
+        "https://www.wonderwebstudio.com/solutions/landscaping-ppc-management/"
+      ],
+      "clicks": 0,
+      "impressions": 95,
+      "ctr": 0,
+      "position": 37.5
+    }
+  ],
+  "queries": [
+    {
+      "ok": true,
+      "siteUrl": "sc-domain:wonderwebstudio.com",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-28",
+      "dimensions": [
+        "query"
+      ],
+      "rowCount": 11,
+      "rows": [
+        {
+          "keys": [
+            "appliance marketing agency"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 63
+        },
+        {
+          "keys": [
+            "appliance repair digital marketing"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 49.3
+        },
+        {
+          "keys": [
+            "appliance repair digital marketing agency"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 9.3
+        },
+        {
+          "keys": [
+            "appliance repair google ads agency"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 55.3
+        },
+        {
+          "keys": [
+            "appliance repair google ads company"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 61.5
+        },
+        {
+          "keys": [
+            "appliance repair marketing agency"
+          ],
+          "clicks": 0,
+          "impressions": 60,
+          "ctr": 0,
+          "position": 29.3
+        },
+        {
+          "keys": [
+            "appliance repair paid search agency"
+          ],
+          "clicks": 0,
+          "impressions": 10,
+          "ctr": 0,
+          "position": 59.3
+        },
+        {
+          "keys": [
+            "appliance repair social media management"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 54
+        },
+        {
+          "keys": [
+            "appliance repair social media marketing company"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 63.3
+        },
+        {
+          "keys": [
+            "appliance repair web design company"
+          ],
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 29.8
+        },
+        {
+          "keys": [
+            "marketing appliance repair business"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 79
+        }
+      ],
+      "hasMore": false,
+      "meta": {
+        "projectId": "5bd59979-fb03-4354-960a-f8d85fb2b3e1",
+        "url": "https://app.openseo.so/p/5bd59979-fb03-4354-960a-f8d85fb2b3e1/search-performance"
+      },
+      "resultId": "77cfdb09-b141-4630-8ebd-fcc51edaa552"
+    },
+    {
+      "ok": true,
+      "siteUrl": "sc-domain:wonderwebstudio.com",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-28",
+      "dimensions": [
+        "query"
+      ],
+      "rowCount": 12,
+      "rows": [
+        {
+          "keys": [
+            "green industry ppc campaign management"
+          ],
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 63
+        },
+        {
+          "keys": [
+            "landscaper ppc agency"
+          ],
+          "clicks": 0,
+          "impressions": 14,
+          "ctr": 0,
+          "position": 49.4
+        },
+        {
+          "keys": [
+            "landscaper ppc management"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 19.9
+        },
+        {
+          "keys": [
+            "landscaper ppc services"
+          ],
+          "clicks": 0,
+          "impressions": 15,
+          "ctr": 0,
+          "position": 23.1
+        },
+        {
+          "keys": [
+            "landscaping company ppc agency"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 25
+        },
+        {
+          "keys": [
+            "landscaping company ppc management"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 53.3
+        },
+        {
+          "keys": [
+            "landscaping ppc agency"
+          ],
+          "clicks": 0,
+          "impressions": 15,
+          "ctr": 0,
+          "position": 20.1
+        },
+        {
+          "keys": [
+            "landscaping ppc services"
+          ],
+          "clicks": 0,
+          "impressions": 14,
+          "ctr": 0,
+          "position": 31.9
+        },
+        {
+          "keys": [
+            "ppc agency for landscapers"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 24.5
+        },
+        {
+          "keys": [
+            "ppc management for landscaping services"
+          ],
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 70.2
+        },
+        {
+          "keys": [
+            "ppc management for lawn care companies"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 47.5
+        },
+        {
+          "keys": [
+            "ppc services for landscaping companies"
+          ],
+          "clicks": 0,
+          "impressions": 6,
+          "ctr": 0,
+          "position": 52.7
+        }
+      ],
+      "hasMore": false,
+      "meta": {
+        "projectId": "5bd59979-fb03-4354-960a-f8d85fb2b3e1",
+        "url": "https://app.openseo.so/p/5bd59979-fb03-4354-960a-f8d85fb2b3e1/search-performance"
+      },
+      "resultId": "09aeec70-fb79-49b5-9903-298968019b0d"
+    },
+    {
+      "ok": true,
+      "siteUrl": "sc-domain:wonderwebstudio.com",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-28",
+      "dimensions": [
+        "query"
+      ],
+      "rowCount": 19,
+      "rows": [
+        {
+          "keys": [
+            "custom home builder seo"
+          ],
+          "clicks": 0,
+          "impressions": 20,
+          "ctr": 0,
+          "position": 21.8
+        },
+        {
+          "keys": [
+            "custom home builder seo words"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 26
+        },
+        {
+          "keys": [
+            "custom home builders seo"
+          ],
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 12
+        },
+        {
+          "keys": [
+            "home builder seo"
+          ],
+          "clicks": 0,
+          "impressions": 179,
+          "ctr": 0,
+          "position": 45.9
+        },
+        {
+          "keys": [
+            "home builder website optimization"
+          ],
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 22.4
+        },
+        {
+          "keys": [
+            "home builders search engine optimization"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 29
+        },
+        {
+          "keys": [
+            "home+builder+seo"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 30
+        },
+        {
+          "keys": [
+            "luxury home builder seo"
+          ],
+          "clicks": 0,
+          "impressions": 26,
+          "ctr": 0,
+          "position": 25.9
+        },
+        {
+          "keys": [
+            "recommended phrases for home builder website seo"
+          ],
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 36.8
+        },
+        {
+          "keys": [
+            "seo blueprint for homebuilders"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 56
+        },
+        {
+          "keys": [
+            "seo for custom home builder business"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 38.9
+        },
+        {
+          "keys": [
+            "seo for custom home builders"
+          ],
+          "clicks": 0,
+          "impressions": 28,
+          "ctr": 0,
+          "position": 14.7
+        },
+        {
+          "keys": [
+            "seo for custom homebuilders"
+          ],
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 27.1
+        },
+        {
+          "keys": [
+            "seo for home builders"
+          ],
+          "clicks": 0,
+          "impressions": 34,
+          "ctr": 0,
+          "position": 49.3
+        },
+        {
+          "keys": [
+            "seo for home builders jan"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 19
+        },
+        {
+          "keys": [
+            "seo for homebuilders"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 27.7
+        },
+        {
+          "keys": [
+            "seo for luxury home builders"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 40
+        },
+        {
+          "keys": [
+            "seo home builder"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 23
+        },
+        {
+          "keys": [
+            "seo keywords custom home builder"
+          ],
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 29
+        }
+      ],
+      "hasMore": false,
+      "meta": {
+        "projectId": "5bd59979-fb03-4354-960a-f8d85fb2b3e1",
+        "url": "https://app.openseo.so/p/5bd59979-fb03-4354-960a-f8d85fb2b3e1/search-performance"
+      },
+      "resultId": "ea40872f-bc78-43ba-b281-3c5b2b206c11"
+    }
+  ],
+  "limits": [
+    "Search Console average positions are historical averages, not current fixed rankings.",
+    "Page and query totals can differ due to query anonymization.",
+    "Keyword demand metrics unavailable: insufficient OpenSEO credits; no volume/difficulty claims."
+  ]
+}

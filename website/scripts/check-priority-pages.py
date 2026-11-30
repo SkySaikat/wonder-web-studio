@@ -1,11 +1,16 @@
 """Check the three improved buyer pages on localhost without sending forms or external indexing requests."""
-import csv,json,re,urllib.request,xml.etree.ElementTree as ET
+import argparse,json,re,urllib.request,xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse,parse_qs
-BASE='http://127.0.0.1:3010'
+parser=argparse.ArgumentParser()
+parser.add_argument('--base',default='http://127.0.0.1:3010')
+parser.add_argument('--out',default='../seo-planning/2026-12-01')
+args=parser.parse_args()
+BASE=args.base.rstrip('/')
 DOMAIN='https://www.wonderwebstudio.com'
-OUT=Path('../seo-planning/2026-11-25')
+OUT=Path(args.out)
+OUT.mkdir(parents=True,exist_ok=True)
 
 class Page(HTMLParser):
  def __init__(self):

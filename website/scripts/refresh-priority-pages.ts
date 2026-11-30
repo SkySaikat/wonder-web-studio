@@ -5,16 +5,16 @@ import {leadGuarantee,leadGuaranteeFaq} from '../src/lib/studio-commitment';
 
 type Section={id:string;title:string;body:string[];subheads?:{title:string;body:string[]}[];bullets?:string[];table?:{headers:string[];rows:string[][]}};
 type Revision={id:string;kind:'solutions'|'resources';title:string;seoTitle:string;summary:string;service:string;sections:Section[];faqs:[string,string][];sources:{title:string;url:string}[]};
-const updated='2026-11-25';
+const updated='2026-12-01';
 const revisions:Revision[]=[
 {
- id:'16383',kind:'solutions',title:'Appliance repair marketing that connects searches to service calls',seoTitle:'Appliance Repair Marketing Agency: SEO & Ads',service:'google-ads',
- summary:'Google Ads, local SEO and websites for U.S. appliance repair companies. Attract relevant repair inquiries and connect them to your dispatch team.',
+ id:'16383',kind:'solutions',title:'Appliance repair marketing for the calls you want.',seoTitle:'Appliance Repair Marketing Agency | SEO & Google Ads',service:'google-ads',
+ summary:'Win more of the repair work you want with SEO, Google Ads and a clearer website. Get a free marketing review for your U.S. appliance repair business.',
  sections:[
   {id:'repair-marketing',title:'A marketing plan built around the repairs you actually take',body:[
    'Wonderweb Studio helps appliance repair businesses connect search advertising, local visibility and a useful website with the people who answer their calls. We start with your accepted appliances, brands, service areas and dispatch capacity, then define the work in a written proposal. You can hire us for a focused channel or a connected marketing program.',
    'A refrigerator that stopped cooling, a washer that will not drain and a restaurant looking for commercial equipment service are different inquiries. Your marketing should make those differences clear. A campaign that generates calls for appliances you do not repair is creating work for the office without helping the business.',
-   'Our team works remotely with U.S. businesses. Your real service territory shapes the campaign; a city mentioned in a plan does not imply a Wonderweb office there.',
+   'We are a remote digital marketing agency serving U.S. appliance repair companies. Your actual service ZIP codes, accepted brands and technician availability shape the plan.',
   ]},
   {id:'service-scope',title:'What our appliance repair marketing can include',body:['We recommend the channels that fit the problem. A business missing useful search visibility needs a different scope from one receiving plenty of calls but losing them during intake.'],subheads:[
    {title:'Google Ads for the services you can fulfill',body:['We organize search campaigns around the repair categories, coverage and hours agreed with you. Ad copy should make the service clear before someone clicks. We review search terms and inquiry outcomes together so irrelevant traffic can be addressed without blindly blocking valuable searches. See the [appliance repair Google Ads guide](/solutions/appliance-repair-google-ads/) for the channel-specific discussion.']},
@@ -52,8 +52,8 @@ const revisions:Revision[]=[
  sources:[{title:'Google Business Profile: represent your real business and service area',url:'https://support.google.com/business/answer/3038177'},{title:'Google Ads: how Ad Rank affects eligibility and placement',url:'https://support.google.com/google-ads/answer/1722122'}],
 },
 {
- id:'19151',kind:'solutions',title:'Landscaping PPC management for the jobs you want to win',seoTitle:'Landscaping PPC Agency: Google Ads Management',service:'google-ads',
- summary:'Google Ads management for U.S. landscaping companies. Separate maintenance and installation campaigns, improve landing pages and track qualified inquiries.',
+ id:'19151',kind:'solutions',title:'Landscaping PPC that puts your next project in reach.',seoTitle:'Landscaping PPC Agency | Google Ads for Landscapers',service:'google-ads',
+ summary:'Google Ads for U.S. landscapers who want better-fit lawn care, hardscape and installation inquiries. Get a free review of your campaigns and landing pages.',
  sections:[
   {id:'landscaping-offer',title:'Paid search built around your crews, coverage and project mix',body:[
    'Wonderweb Studio plans and manages landscaping Google Ads campaigns around the work your business wants to discuss. We connect service-specific searches, relevant landing pages and inquiry tracking so you can judge the campaign by suitable opportunities, not just clicks.',
@@ -100,8 +100,8 @@ const revisions:Revision[]=[
  sources:[{title:'Google Ads: location targeting and its limits',url:'https://support.google.com/google-ads/answer/1722043'},{title:'Google Ads: eligibility and placement depend on Ad Rank',url:'https://support.google.com/google-ads/answer/1722122'}],
 },
 {
- id:'74097',kind:'resources',title:'SEO for custom home builders: 9 ways to attract better-fit inquiries',seoTitle:'SEO for Custom Home Builders: 9 Priorities',service:'seo',
- summary:'A practical SEO guide for U.S. custom home builders: plan service pages, project galleries, local visibility and inquiry tracking around the homes you build.',
+ id:'74097',kind:'resources',title:'SEO for custom home builders: a practical 90-day plan.',seoTitle:'SEO for Custom Home Builders: Keywords & 90-Day Plan',service:'seo',
+ summary:'A practical home-builder SEO plan with keyword examples, project-page guidance and nine priorities. Attract better-fit U.S. build inquiries with Wonderweb.',
  sections:[
   {id:'custom-builder-seo',title:'1. What makes SEO different for a custom home builder?',body:[
    'SEO for custom home builders should help the right prospective client discover your work, understand your process and decide whether to start a conversation. Begin with the build types, real service areas, project evidence and inquiry path your business needs. A long list of city pages is not a substitute for those answers.',
@@ -162,6 +162,44 @@ const revisions:Revision[]=[
  sources:[{title:'Google: SEO Starter Guide',url:'https://developers.google.com/search/docs/fundamentals/seo-starter-guide'},{title:'Google: representing your business accurately',url:'https://support.google.com/business/answer/3038177'},{title:'Google: image SEO best practices',url:'https://developers.google.com/search/docs/appearance/google-images'},{title:'Google: AI features and your website',url:'https://developers.google.com/search/docs/appearance/ai-features'}],
 },
 ];
+
+// December expansion: answer the buying questions behind the observed U.S. searches.
+const additions:{id:string;before:string;section:Section}[]=[
+ {id:'16383',before:'job-fit',section:{id:'choose-your-channel',title:'Which marketing channel should an appliance repair business start with?',body:[
+  'Start with the biggest gap between a local search and a repair appointment. Our first review looks at whether people can find you, whether the page explains the repairs you accept, and whether your office can turn a suitable inquiry into an appointment.',
+  'For example, an independent company with available refrigerator-repair appointments could test a focused search campaign in its actual dispatch area. A company already receiving suitable calls but missing them needs a better intake process before it pays for more traffic. These are planning examples, not promised results.',
+ ],table:{headers:['Your current situation','First priority','What we would check'],rows:[
+  ['Open capacity, little search visibility','A focused Google Ads test','Repair categories, service ZIP codes, budget and call coverage'],
+  ['Relevant searches, unclear or dated website','Service pages and mobile contact flow','Brands, diagnostic process, contact buttons and working forms'],
+  ['Inconsistent local information','Local SEO foundations','Actual service area, eligible business profile and core repair pages'],
+  ['Calls arrive but few appointments follow','Inquiry quality and dispatch handoff','Missed calls, out-of-area requests and accepted appointments'],
+ ]}}},
+ {id:'19151',before:'management-scope',section:{id:'keyword-to-project',title:'Match landscaping keywords to the right estimate request',body:[
+  'Choose searches that describe work you sell, then send each group to a page that explains that work. The examples below are starting points for research, not verified search volumes or a ready-to-import keyword list.',
+  'A patio contractor should not use the same offer as a weekly mowing service. An installation form can ask about project type, property location and timing; a maintenance form can ask about property type and service frequency. Keep the first step short, with detailed qualification during follow-up.',
+ ],table:{headers:['Example customer search','Matching destination','Useful qualification'],rows:[
+  ['paver patio installer near me','Patio and hardscape installation page','Project type, address and intended timing'],
+  ['weekly lawn care in [city]','Recurring lawn-care service page','ZIP code, property type and frequency'],
+  ['commercial landscape maintenance [city]','Commercial grounds-care page','Site type, scope and contract timing'],
+  ['landscape design and installation [city]','Design-and-build service page','Design needs, location and consultation readiness'],
+ ]}}},
+ {id:'74097',before:'website-structure',section:{id:'builder-keywords',title:'Home-builder SEO keywords: match the search to the buyer',body:[
+  'The best starting keywords describe the homes you build, where you build them and the decisions your buyers need to make. These are example research themes; validate them against your own Search Console data and the services you actually offer.',
+  'Do not make one page for every phrase. A single strong page can answer closely related searches, while a different build type or a detailed project story may deserve its own URL. This guide targets builders choosing SEO help; your own website should speak to people choosing a builder.',
+ ],table:{headers:['Example buyer search','Best page to develop','What the buyer needs to see'],rows:[
+  ['custom home builder in [real service area]','A useful regional or service-area page','Actual coverage, relevant projects and the inquiry process'],
+  ['build on your lot [service area]','A build-on-your-lot service page','Site information needed, responsibilities and planning steps'],
+  ['luxury custom home builder [service area]','A relevant service page and project stories','Material decisions, design approach and authorized project photography'],
+  ['design build vs architect and builder','A comparison guide linked to your real service','Who handles design, estimates and coordination'],
+  ['how to choose a custom home builder','A practical buyer checklist','Questions about experience, process, responsibilities and references'],
+ ]}}},
+];
+for(const addition of additions){
+ const revision=revisions.find(r=>r.id===addition.id)!;
+ const index=revision.sections.findIndex(s=>s.id===addition.before);
+ if(index<0)throw new Error(`Missing section: ${addition.before}`);
+ revision.sections.splice(index,0,addition.section);
+}
 
 const esc=(s:string)=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const inline=(s:string)=>esc(s).replace(/\[([^\]]+)\]\(([^)]+)\)/g,(_,label,href)=>`<a href="${href}"${href.startsWith('https:')?' target="_blank" rel="noopener noreferrer"':''}>${label}</a>`);
