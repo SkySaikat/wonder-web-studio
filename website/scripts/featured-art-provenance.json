@@ -206,6 +206,41 @@
       "scene": "A neatly arranged project brief, transparent shield, envelope and agreement folder with blank lines. No legal seals or readable private details.",
       "prompt": "Create a polished editorial illustration for Wonderweb Studio, a remote web design and digital marketing agency focused on US small businesses and serving clients worldwide. Landscape 16:9. Sophisticated tactile 3D paper-and-ceramic forms, fine sand-like grain, soft studio shadows, warm ivory background, cobalt and lavender with a restrained lime accent. Distinct thoughtful composition, objects large and readable on mobile, elegant professional design. No text, letters, numbers, logos, watermarks, flags, fake metrics, money piles or growth promises. Conceptual artwork, not a photograph of a real client or office.\nSubject: A neatly arranged project brief, transparent shield, envelope and agreement folder with blank lines. No legal seals or readable private details.",
       "sha256": "b25c5e4e8b37ee8350b00e9b5a19cf0c3fe125b25c09a096db52b93fd044c5bf"
+    },
+    {
+      "slug": "dentists",
+      "file": "/editorial/topics/dentists.webp",
+      "scene": "A calm miniature dental practice scene: a reclining dental chair, an oversized toothbrush and a smooth ceramic tooth beside a small appointment calendar and a phone showing a map pin.",
+      "prompt": "Create a polished editorial illustration for Wonderweb Studio, a remote web design and digital marketing agency focused on US small businesses and serving clients worldwide. Landscape 16:9. Sophisticated tactile 3D paper-and-ceramic forms, fine sand-like grain, soft studio shadows, warm ivory background, cobalt and lavender with a restrained lime accent. Distinct thoughtful composition, objects large and readable on mobile, elegant professional design. No text, letters, numbers, logos, watermarks, flags, fake metrics, money piles or growth promises. Conceptual artwork, not a photograph of a real client or office.\nSubject: A calm miniature dental practice scene: a reclining dental chair, an oversized toothbrush and a smooth ceramic tooth beside a small appointment calendar and a phone showing a map pin.",
+      "sha256": "4105989bb19e7b3c7a529bbe3c06263636859300cadea013e8569538c46e7db1"
+    },
+    {
+      "slug": "law-firms",
+      "file": "/editorial/topics/law-firms.webp",
+      "scene": "A composed miniature law office scene: balanced scales of justice, a stack of case folders, a gavel and a desk phone beside an open laptop with a simple inquiry form shape.",
+      "prompt": "Create a polished editorial illustration for Wonderweb Studio, a remote web design and digital marketing agency focused on US small businesses and serving clients worldwide. Landscape 16:9. Sophisticated tactile 3D paper-and-ceramic forms, fine sand-like grain, soft studio shadows, warm ivory background, cobalt and lavender with a restrained lime accent. Distinct thoughtful composition, objects large and readable on mobile, elegant professional design. No text, letters, numbers, logos, watermarks, flags, fake metrics, money piles or growth promises. Conceptual artwork, not a photograph of a real client or office.\nSubject: A composed miniature law office scene: balanced scales of justice, a stack of case folders, a gavel and a desk phone beside an open laptop with a simple inquiry form shape.",
+      "sha256": "892414333faeb13f9003e81831aceda14fa07de1c345690fb2d61c5033384f50"
+    },
+    {
+      "slug": "real-estate",
+      "file": "/editorial/topics/real-estate.webp",
+      "scene": "A miniature neighborhood of three paper houses with one highlighted by a map pin, a set of house keys and a phone showing a simple home listing card shape.",
+      "prompt": "Create a polished editorial illustration for Wonderweb Studio, a remote web design and digital marketing agency focused on US small businesses and serving clients worldwide. Landscape 16:9. Sophisticated tactile 3D paper-and-ceramic forms, fine sand-like grain, soft studio shadows, warm ivory background, cobalt and lavender with a restrained lime accent. Distinct thoughtful composition, objects large and readable on mobile, elegant professional design. No text, letters, numbers, logos, watermarks, flags, fake metrics, money piles or growth promises. Conceptual artwork, not a photograph of a real client or office.\nSubject: A miniature neighborhood of three paper houses with one highlighted by a map pin, a set of house keys and a phone showing a simple home listing card shape.",
+      "sha256": "227f2690819d1e1936f429a8be74270db6aa24145903ad982cc777bad9f2d73f"
+    },
+    {
+      "slug": "ai-answers",
+      "file": "/editorial/topics/ai-answers.webp",
+      "scene": "A large friendly chat bubble made of ceramic floating above a small storefront, with smaller answer cards flowing from the bubble toward the shop door and a subtle magnifying glass set aside.",
+      "prompt": "Create a polished editorial illustration for Wonderweb Studio, a remote web design and digital marketing agency focused on US small businesses and serving clients worldwide. Landscape 16:9. Sophisticated tactile 3D paper-and-ceramic forms, fine sand-like grain, soft studio shadows, warm ivory background, cobalt and lavender with a restrained lime accent. Distinct thoughtful composition, objects large and readable on mobile, elegant professional design. No text, letters, numbers, logos, watermarks, flags, fake metrics, money piles or growth promises. Conceptual artwork, not a photograph of a real client or office.\nSubject: A large friendly chat bubble made of ceramic floating above a small storefront, with smaller answer cards flowing from the bubble toward the shop door and a subtle magnifying glass set aside.",
+      "sha256": "6fe429bb3bdb3f270ad429358bdb9367f71ae417f15ce622439f867a30cbf415"
+    },
+    {
+      "slug": "med-spas",
+      "file": "/editorial/topics/med-spas.webp",
+      "scene": "A serene miniature aesthetic clinic scene: a treatment bed with a soft rolled towel, a small skincare bottle and facial roller, a mirror and a phone showing a simple booking calendar shape.",
+      "prompt": "Create a polished editorial illustration for Wonderweb Studio, a remote web design and digital marketing agency focused on US small businesses and serving clients worldwide. Landscape 16:9. Sophisticated tactile 3D paper-and-ceramic forms, fine sand-like grain, soft studio shadows, warm ivory background, cobalt and lavender with a restrained lime accent. Distinct thoughtful composition, objects large and readable on mobile, elegant professional design. No text, letters, numbers, logos, watermarks, flags, fake metrics, money piles or growth promises. Conceptual artwork, not a photograph of a real client or office.\nSubject: A serene miniature aesthetic clinic scene: a treatment bed with a soft rolled towel, a small skincare bottle and facial roller, a mirror and a phone showing a simple booking calendar shape.",
+      "sha256": "721534ecf3f03209e9449233dde21ab2bda28a00f5cff6c28ee7d9444b750dc2"
     }
   ]
 }

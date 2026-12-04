@@ -1,0 +1,177 @@
+{
+  "model": "gemini-3.1-flash-image",
+  "provider": "Google Gemini API",
+  "generated": "2026-12-05",
+  "note": "AI-generated illustrative photography. Not real clients, staff or projects.",
+  "style": "Photorealistic editorial photograph, natural light, shallow depth of field, shot on a 35mm lens, warm and genuine, candid not posed, modern American setting, soft neutral colour palette with a subtle cobalt blue accent in clothing or props. Landscape 4:3. Absolutely no text, letters, numbers, signage, logos, brand names, watermarks or screens with readable content anywhere in the image. Realistic hands and faces.",
+  "assets": [
+    {
+      "slug": "journey-discovery",
+      "file": "/photos/journey-discovery.webp",
+      "scene": "A homeowner in her thirties sitting on a sofa at home, looking at her phone with a focused expression, as if searching for a local service.",
+      "sha256": "837dcdc4ce564b20566456e8012eec6090172005c2de26edb4f6519f344eeee7"
+    },
+    {
+      "slug": "journey-confidence",
+      "file": "/photos/journey-confidence.webp",
+      "scene": "A couple at a kitchen table looking at a laptop together and nodding, comparing a service provider online, relaxed and reassured.",
+      "sha256": "7938875bc02226d899b0f952998909c20661381e0248ad3a03b447cc2d735aca"
+    },
+    {
+      "slug": "journey-connection",
+      "file": "/photos/journey-connection.webp",
+      "scene": "A friendly contractor in a clean work shirt standing beside a white work van, smiling while talking on a mobile phone.",
+      "sha256": "6442dd2e4f7ffc433bb1a967e55387272b745514dc879eb57cb5942279c53120"
+    },
+    {
+      "slug": "journey-momentum",
+      "file": "/photos/journey-momentum.webp",
+      "scene": "A small business owner and a colleague in a bright workshop office reviewing results on a tablet together, pleased and engaged.",
+      "sha256": "02e3f3dc7de5fd54187fc5405993487e84c92eef355fb6ec0de3696429306771"
+    },
+    {
+      "slug": "dentists",
+      "file": "/photos/dentists.webp",
+      "scene": "A smiling dentist in scrubs talking with a relaxed adult patient seated in a modern dental chair in a bright clinic.",
+      "sha256": "7c5a872fa31b444793baf22906c10d2cba55a88eeea0d165860d64487ebe5bba"
+    },
+    {
+      "slug": "law-firms",
+      "file": "/photos/law-firms.webp",
+      "scene": "An attorney in smart business attire listening attentively to a client across a desk in a bright modern office.",
+      "sha256": "3f9070d9a67f346b0656c6df9625dd4bae3168be3a1e327f7293b2ee6c8a3b1b"
+    },
+    {
+      "slug": "real-estate",
+      "file": "/photos/real-estate.webp",
+      "scene": "A real estate agent handing house keys to a happy couple on the front porch of a suburban home.",
+      "sha256": "2039e15506f04f65a98e2c383d3657c3d0cd42f07e3fcde44af673cb4effb7a2"
+    },
+    {
+      "slug": "med-spas",
+      "file": "/photos/med-spas.webp",
+      "scene": "An aesthetician in a clean uniform consulting warmly with a client in a calm, minimalist treatment room.",
+      "sha256": "58f4833cdde9e4820d5ca1df30435d4b5aac58ccff1b6ebae128558d6ea77469"
+    },
+    {
+      "slug": "roofing",
+      "file": "/photos/roofing.webp",
+      "scene": "A roofer wearing a safety harness and gloves installing shingles on a residential roof on a clear day.",
+      "sha256": "71d3e5a2c27292f9dfcec15a1b9302920184c3ed89d74e3ea3e1e507286b6eb8"
+    },
+    {
+      "slug": "hvac",
+      "file": "/photos/hvac.webp",
+      "scene": "An HVAC technician in uniform servicing an outdoor air-conditioning unit beside a house, tools in hand.",
+      "sha256": "5a058d0df8a4511c84935eaf49a6b44c6b9df2a8ed9a99677eab4c77c7e0548a"
+    },
+    {
+      "slug": "plumbing",
+      "file": "/photos/plumbing.webp",
+      "scene": "A plumber kneeling under a kitchen sink fixing a pipe with a wrench, homeowner blurred in the background.",
+      "sha256": "e5a1d14bb2e8ac818f304bc50eec8d3ba611262d62f54749dfc1d07a961acc77"
+    },
+    {
+      "slug": "electricians",
+      "file": "/photos/electricians.webp",
+      "scene": "An electrician in safety glasses working carefully on a residential electrical panel with insulated tools.",
+      "sha256": "effd305cf2673ef87db4f7938f90b930ad396ae8353a815860162c88cb33d1ca"
+    },
+    {
+      "slug": "bathroom-remodeling",
+      "file": "/photos/bathroom-remodeling.webp",
+      "scene": "A tradesperson installing large-format tile in a bright, newly remodeled bathroom with a walk-in shower.",
+      "sha256": "2f3a361d1c9bc8f251bdc1603936a03af7ef52b918f07a4452e63cdeb84a417b"
+    },
+    {
+      "slug": "kitchen-remodeling",
+      "file": "/photos/kitchen-remodeling.webp",
+      "scene": "A carpenter fitting cabinet doors in a bright newly remodeled kitchen with a stone island.",
+      "sha256": "8ede5cb9a30ab9134134b8557ca428dfc7e7b624fede674bcba0c148b6c643c2"
+    },
+    {
+      "slug": "landscaping",
+      "file": "/photos/landscaping.webp",
+      "scene": "A landscaper planting shrubs in a neat front garden of a suburban home on a sunny morning.",
+      "sha256": "77634dab3a839c86abd160afc1fe6b7e81d51b50aa3586a16b419bdf2dbef66a"
+    },
+    {
+      "slug": "pest-control",
+      "file": "/photos/pest-control.webp",
+      "scene": "A pest-control technician in a clean uniform inspecting the exterior foundation of a house with a flashlight.",
+      "sha256": "98dfda447f95e00d84af9d91e219a08ba8ebb7b28524b91763ac569360644212"
+    },
+    {
+      "slug": "svc-dev",
+      "file": "/photos/svc-dev.webp",
+      "scene": "A web developer working at a laptop in a tidy home office with a second monitor turned away from the camera, concentrating.",
+      "sha256": "8a643cbad355b639bd70c91e8dfbbe2bb2a8437195349b5611167b977bbb31ff"
+    },
+    {
+      "slug": "svc-ads",
+      "file": "/photos/svc-ads.webp",
+      "scene": "A contractor in a work shirt sitting in the cab of a truck, glancing at a phone with a pleased expression as a new enquiry arrives, phone screen not visible.",
+      "sha256": "13667cd46f38d0f9e190a8887b852d9bad2f7766ec0a7ca8085f145705e680c5"
+    },
+    {
+      "slug": "svc-social",
+      "file": "/photos/svc-social.webp",
+      "scene": "A tradesperson holding up a phone to film a finished kitchen renovation for social media, seen from the side.",
+      "sha256": "6a880873546087b3f6feae0666775af3508dc3ca62abfb302e56aa8337428eac"
+    },
+    {
+      "slug": "svc-reviews",
+      "file": "/photos/svc-reviews.webp",
+      "scene": "A homeowner shaking hands with a smiling tradesperson at the front door after a finished job.",
+      "sha256": "018955064f6b5e96735cd931f7f257442c63b304df92c2cd1b60492e76ac5e1b"
+    },
+    {
+      "slug": "svc-content",
+      "file": "/photos/svc-content.webp",
+      "scene": "A photographer with a camera capturing a newly finished living room renovation while the contractor watches.",
+      "sha256": "bf42d5ce12577b83474686e9cf53789df12b5a4bfba63f3ba74174a1b7f939fd"
+    },
+    {
+      "slug": "svc-design",
+      "file": "/photos/svc-design.webp",
+      "scene": "A graphic designer at a desk arranging colour swatches and printed layouts with abstract shapes only, no text.",
+      "sha256": "8fa7c275c1e76c0d395aecfb0faca041d0cf4843665fe0660dd9dbc8b151495f"
+    },
+    {
+      "slug": "svc-email",
+      "file": "/photos/svc-email.webp",
+      "scene": "A small business owner at a cafe table typing on a laptop with a coffee, relaxed and focused, screen turned away.",
+      "sha256": "3044c23311e78d7bffcdb56096821af7a2eeb7c0c007eb1876ecdec102c7d866"
+    },
+    {
+      "slug": "svc-automation",
+      "file": "/photos/svc-automation.webp",
+      "scene": "An office manager wearing a headset at a bright front desk, smiling while taking a customer call.",
+      "sha256": "b41b107c899329dc7a2468cb4a6b8b4e641d0bef9305bb04758f8e2097927bb0"
+    },
+    {
+      "slug": "svc-team",
+      "file": "/photos/svc-team.webp",
+      "scene": "Three colleagues around a table in a bright studio discussing plans, one gesturing, laptops turned away from the camera.",
+      "sha256": "10e073b7d92fe30908efda6bbb4d1a882005d8b0a49c9588bf8a2fec24f4ac83"
+    },
+    {
+      "slug": "svc-voice",
+      "file": "/photos/svc-voice.webp",
+      "scene": "A homeowner standing in a kitchen speaking a question to a phone held near her mouth, as if asking an AI assistant.",
+      "sha256": "39845e495e4dc6d747be6af88d7e2da25ad552e542cdce3da2d46044378fc0a6"
+    },
+    {
+      "slug": "svc-creator",
+      "file": "/photos/svc-creator.webp",
+      "scene": "A video creator adjusting a camera on a tripod in a small home studio with soft lights.",
+      "sha256": "7794f8fea934cb258e0ea8a503aac96b34d35ee3a8b0a3df96df4817522602ea"
+    },
+    {
+      "slug": "small-business",
+      "file": "/photos/small-business.webp",
+      "scene": "A small shop owner in an apron standing proudly at the counter of a bright independent store, smiling at a customer.",
+      "sha256": "4d55748720f9983fa2ff355febd575f989756b277a343f2b9fbaecdd0fc881ae"
+    }
+  ]
+}

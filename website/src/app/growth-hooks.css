@@ -1,0 +1,51 @@
+/* Long-form "Me and my team…" hero hooks. Smaller than display headings so a full sentence reads cleanly. */
+h1.hook-title{font-size:clamp(32px,3.5vw,54px)!important;line-height:1.08!important;letter-spacing:-.045em!important;max-width:17em;margin-bottom:22px;text-wrap:balance}
+h1.hook-title em{display:inline!important;font-size:1em!important;margin:0!important;line-height:inherit!important}
+.hero-copy h1.hook-title{font-size:clamp(38px,4.3vw,66px)!important;line-height:1.03!important;max-width:13.5em}
+.hook-keyword{display:block;font-family:var(--font-body);font-size:13px;font-weight:600;letter-spacing:.02em;margin:0 0 14px;opacity:.75}
+.hook-methods{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 24px;padding:0}
+.hook-methods li{font-size:13px;line-height:1.2;padding:8px 14px;border-radius:99px;border:1px solid currentColor;opacity:.9}
+.hook-methods li.hook-methods-label{border:0;padding:0 4px 0 0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.6}
+@media(max-width:700px){h1.hook-title,.hero-copy h1.hook-title{font-size:34px!important;line-height:1.08!important}.hook-methods li{font-size:12px;padding:7px 12px}}
+/* AI search band */
+.ai-search-band{padding:74px 0;background:#201a2b;color:#f6f1ea}
+.ai-search-band .container{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.ai-search-band h2{font-size:clamp(34px,4vw,58px);line-height:1.04;letter-spacing:-.05em;margin:14px 0 20px;color:#fff}
+.ai-search-band h2 em{color:#dcff64;font-style:italic}
+.ai-search-band p{color:#cfc6d8;max-width:560px;margin:0 0 26px}
+.ai-search-band .eyebrow{color:#dcff64}
+.ai-chat{background:#2c2439;border:1px solid #453a57;border-radius:22px;padding:24px;display:grid;gap:14px;font-size:14px}
+.ai-chat span{display:block;padding:13px 16px;border-radius:16px;line-height:1.5}
+.ai-chat .ask{background:#dcff64;color:#201a2b;justify-self:end;max-width:86%;font-weight:600}
+.ai-chat .answer{background:#3a3049;color:#f1ebf7;max-width:92%}
+.ai-chat .answer b{color:#dcff64}
+.ai-chat small{color:#a79bb6;font-size:11px}
+@media(max-width:850px){.ai-search-band{padding:54px 0}.ai-search-band .container{grid-template-columns:1fr;gap:34px}}
+/* Journey cards: real photography instead of icon art */
+.growth-stage-photo{position:relative;margin:16px 0 22px;border-radius:18px;overflow:hidden;aspect-ratio:16/10;background:#0002}
+.growth-stage-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.growth-stage-badge{position:absolute;left:14px;bottom:14px;width:46px;height:46px;border-radius:50%;background:#fff;color:#2310b8;display:grid;place-items:center;box-shadow:0 4px 14px #0003}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.growth-stage:hover .growth-stage-photo img{transform:scale(1.04)}}
+/* Industry list with hover photo preview */
+.industry-showcase{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:28px;align-items:start}
+.industry-preview{position:sticky;top:120px;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:#ddd5cb}
+.industry-preview img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s}
+.industry-preview img.is-active{opacity:1}
+.industry-preview-label{position:absolute;left:14px;bottom:14px;background:rgba(32,26,43,.85);color:#fff;font-size:12px;padding:7px 13px;border-radius:99px}
+.industry-showcase .industry-list>a{display:flex;align-items:center;gap:14px;padding:11px 0}
+.industry-showcase .industry-list>a>span:nth-child(3){font-size:19px;flex:1}
+.industry-showcase .industry-list>a.is-active>span:nth-child(3){color:#2310b8}
+.industry-thumb{width:56px;height:42px;object-fit:cover;border-radius:9px;flex-shrink:0}
+.industry-home{grid-template-columns:.75fr 1.25fr!important;gap:60px!important;align-items:start!important}
+@media(max-width:1000px){.industry-home{grid-template-columns:1fr!important;gap:36px!important}}
+@media(max-width:650px){.industry-showcase{grid-template-columns:1fr}.industry-preview{display:none}}
+/* Legal entity line */
+.footer-legal{margin:18px 0 0;font-size:11px;line-height:1.6;opacity:.72}
+.geo-proof{font-size:13px;opacity:.8;margin-top:14px}
+/* People photography on service, industry and city pages */
+.people-photo{margin:28px 0 0;border-radius:20px;overflow:hidden;aspect-ratio:4/3;background:#ddd5cb}
+.people-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.prose .people-photo{margin:0 0 34px;aspect-ratio:16/9}
+.people-photo-band{padding:0 0 10px}
+.people-photo-wide{margin:0;aspect-ratio:21/9}
+@media(max-width:700px){.people-photo-wide{aspect-ratio:4/3}}

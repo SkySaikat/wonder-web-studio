@@ -1,3 +1,4 @@
+import {locationServiceHook} from '@/lib/growth-hooks';
 import {AuditOffer} from '@/components/audit-offer';
 import Link from 'next/link';
 import {PageSchema} from './page-schema';
@@ -13,7 +14,7 @@ export function LocalWebService({slug}:{slug:string}){
  const path=`/locations/${slug}/web-design/`;
  return <>
   <PageSchema path={path}/>
-  <PageHero featuredPath={path} eyebrow={`${location.name} / WEB DESIGN`} title={brief.headline} description={brief.intro} crumbs={[{label:'Locations',href:'/locations/'},{label:location.name,href:`/locations/${slug}/`},{label:'Web design'}]}>
+  <PageHero featuredPath={path} eyebrow={`${location.name} / WEB DESIGN`} title={`${location.name} web design`} hook={locationServiceHook(location.name,'web-design')} description={`${brief.headline} ${brief.intro}`} crumbs={[{label:'Locations',href:'/locations/'},{label:location.name,href:`/locations/${slug}/`},{label:'Web design'}]}>
    <div className="service-hero-actions"><BookCallButton>Plan your website</BookCallButton><Link className="text-link" href="/pricing/">Compare website pricing ↗</Link></div>
    <p className="scope-note">Serving {location.name} through our remote team. Clear scope, coordinated reviews and a practical handoff.</p>
   </PageHero>

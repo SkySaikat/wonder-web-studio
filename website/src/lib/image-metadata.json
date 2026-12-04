@@ -13921,5 +13921,726 @@
     "width": 1200,
     "height": 800,
     "type": "image/webp"
+  },
+  "/featured/industries--dentists-v2.webp": {
+    "title": "Dentists Marketing Agency | Wonderweb Studio",
+    "description": "A calm miniature dental practice scene: a reclining dental chair, an oversized toothbrush and a smooth ceramic tooth beside a small appointment calendar and a phone showing a map pin. Featured cover for Dentists Marketing Agency. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/industries--law-firms-v2.webp": {
+    "title": "Law Firms Marketing Agency | Wonderweb Studio",
+    "description": "A composed miniature law office scene: balanced scales of justice, a stack of case folders, a gavel and a desk phone beside an open laptop with a simple inquiry form shape. Featured cover for Law Firms Marketing Agency. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/industries--real-estate-v2.webp": {
+    "title": "Real Estate Agents Marketing Agency | Wonderweb Studio",
+    "description": "A miniature neighborhood of three paper houses with one highlighted by a map pin, a set of house keys and a phone showing a simple home listing card shape. Featured cover for Real Estate Agents Marketing Agency. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--columbus-v2.webp": {
+    "title": "Columbus Web Design & Digital Marketing | Wonderweb Studio",
+    "description": "A folded map with neighborhood blocks, service-area boundary lines and a search lens. Featured cover for Columbus Web Design & Digital Marketing. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--charlotte-v2.webp": {
+    "title": "Charlotte Web Design & Digital Marketing | Wonderweb Studio",
+    "description": "A folded map with neighborhood blocks, service-area boundary lines and a search lens. Featured cover for Charlotte Web Design & Digital Marketing. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--atlanta-v2.webp": {
+    "title": "Atlanta Web Design & Digital Marketing | Wonderweb Studio",
+    "description": "A folded map with neighborhood blocks, service-area boundary lines and a search lens. Featured cover for Atlanta Web Design & Digital Marketing. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--san-antonio-v2.webp": {
+    "title": "San Antonio Web Design & Digital Marketing | Wonderweb Studio",
+    "description": "A folded map with neighborhood blocks, service-area boundary lines and a search lens. Featured cover for San Antonio Web Design & Digital Marketing. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--nashville-v2.webp": {
+    "title": "Nashville Web Design & Digital Marketing | Wonderweb Studio",
+    "description": "A folded map with neighborhood blocks, service-area boundary lines and a search lens. Featured cover for Nashville Web Design & Digital Marketing. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--dallas--dentists-v2.webp": {
+    "title": "Dental Marketing in Dallas | Wonderweb Studio",
+    "description": "A calm miniature dental practice scene: a reclining dental chair, an oversized toothbrush and a smooth ceramic tooth beside a small appointment calendar and a phone showing a map pin. Featured cover for Dental Marketing in Dallas. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--dallas--law-firms-v2.webp": {
+    "title": "Law Firm Marketing in Dallas | Wonderweb Studio",
+    "description": "A composed miniature law office scene: balanced scales of justice, a stack of case folders, a gavel and a desk phone beside an open laptop with a simple inquiry form shape. Featured cover for Law Firm Marketing in Dallas. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--dallas--real-estate-v2.webp": {
+    "title": "Real Estate Marketing in Dallas | Wonderweb Studio",
+    "description": "A miniature neighborhood of three paper houses with one highlighted by a map pin, a set of house keys and a phone showing a simple home listing card shape. Featured cover for Real Estate Marketing in Dallas. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--houston--dentists-v2.webp": {
+    "title": "Dental Marketing in Houston | Wonderweb Studio",
+    "description": "A calm miniature dental practice scene: a reclining dental chair, an oversized toothbrush and a smooth ceramic tooth beside a small appointment calendar and a phone showing a map pin. Featured cover for Dental Marketing in Houston. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--houston--law-firms-v2.webp": {
+    "title": "Law Firm Marketing in Houston | Wonderweb Studio",
+    "description": "A composed miniature law office scene: balanced scales of justice, a stack of case folders, a gavel and a desk phone beside an open laptop with a simple inquiry form shape. Featured cover for Law Firm Marketing in Houston. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--houston--real-estate-v2.webp": {
+    "title": "Real Estate Marketing in Houston | Wonderweb Studio",
+    "description": "A miniature neighborhood of three paper houses with one highlighted by a map pin, a set of house keys and a phone showing a simple home listing card shape. Featured cover for Real Estate Marketing in Houston. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--charlotte--dentists-v2.webp": {
+    "title": "Dental Marketing in Charlotte | Wonderweb Studio",
+    "description": "A calm miniature dental practice scene: a reclining dental chair, an oversized toothbrush and a smooth ceramic tooth beside a small appointment calendar and a phone showing a map pin. Featured cover for Dental Marketing in Charlotte. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--charlotte--law-firms-v2.webp": {
+    "title": "Law Firm Marketing in Charlotte | Wonderweb Studio",
+    "description": "A composed miniature law office scene: balanced scales of justice, a stack of case folders, a gavel and a desk phone beside an open laptop with a simple inquiry form shape. Featured cover for Law Firm Marketing in Charlotte. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--charlotte--real-estate-v2.webp": {
+    "title": "Real Estate Marketing in Charlotte | Wonderweb Studio",
+    "description": "A miniature neighborhood of three paper houses with one highlighted by a map pin, a set of house keys and a phone showing a simple home listing card shape. Featured cover for Real Estate Marketing in Charlotte. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--atlanta--dentists-v2.webp": {
+    "title": "Dental Marketing in Atlanta | Wonderweb Studio",
+    "description": "A calm miniature dental practice scene: a reclining dental chair, an oversized toothbrush and a smooth ceramic tooth beside a small appointment calendar and a phone showing a map pin. Featured cover for Dental Marketing in Atlanta. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--atlanta--law-firms-v2.webp": {
+    "title": "Law Firm Marketing in Atlanta | Wonderweb Studio",
+    "description": "A composed miniature law office scene: balanced scales of justice, a stack of case folders, a gavel and a desk phone beside an open laptop with a simple inquiry form shape. Featured cover for Law Firm Marketing in Atlanta. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--atlanta--real-estate-v2.webp": {
+    "title": "Real Estate Marketing in Atlanta | Wonderweb Studio",
+    "description": "A miniature neighborhood of three paper houses with one highlighted by a map pin, a set of house keys and a phone showing a simple home listing card shape. Featured cover for Real Estate Marketing in Atlanta. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--phoenix--dentists-v2.webp": {
+    "title": "Dental Marketing in Phoenix | Wonderweb Studio",
+    "description": "A calm miniature dental practice scene: a reclining dental chair, an oversized toothbrush and a smooth ceramic tooth beside a small appointment calendar and a phone showing a map pin. Featured cover for Dental Marketing in Phoenix. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--phoenix--law-firms-v2.webp": {
+    "title": "Law Firm Marketing in Phoenix | Wonderweb Studio",
+    "description": "A composed miniature law office scene: balanced scales of justice, a stack of case folders, a gavel and a desk phone beside an open laptop with a simple inquiry form shape. Featured cover for Law Firm Marketing in Phoenix. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--phoenix--real-estate-v2.webp": {
+    "title": "Real Estate Marketing in Phoenix | Wonderweb Studio",
+    "description": "A miniature neighborhood of three paper houses with one highlighted by a map pin, a set of house keys and a phone showing a simple home listing card shape. Featured cover for Real Estate Marketing in Phoenix. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/editorial/topics/dentists.webp": {
+    "title": "dentists editorial illustration",
+    "description": "A calm miniature dental practice scene: a reclining dental chair, an oversized toothbrush and a smooth ceramic tooth beside a small appointment calendar and a phone showing a map pin. Gemini-generated conceptual artwork for Wonderweb Studio.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/editorial/topics/law-firms.webp": {
+    "title": "law firms editorial illustration",
+    "description": "A composed miniature law office scene: balanced scales of justice, a stack of case folders, a gavel and a desk phone beside an open laptop with a simple inquiry form shape. Gemini-generated conceptual artwork for Wonderweb Studio.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/editorial/topics/real-estate.webp": {
+    "title": "real estate editorial illustration",
+    "description": "A miniature neighborhood of three paper houses with one highlighted by a map pin, a set of house keys and a phone showing a simple home listing card shape. Gemini-generated conceptual artwork for Wonderweb Studio.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/editorial/topics/ai-answers.webp": {
+    "title": "ai answers editorial illustration",
+    "description": "A large friendly chat bubble made of ceramic floating above a small storefront, with smaller answer cards flowing from the bubble toward the shop door and a subtle magnifying glass set aside. Gemini-generated conceptual artwork for Wonderweb Studio.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/seo/industries--dentists.png": {
+    "title": "Dentists - Wonderweb Studio",
+    "description": "Featured social preview for Dentists. Websites, SEO, ads and content for dental practices. Explore a connected plan, clear deliverables and inquiry support from Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/industries--law-firms.png": {
+    "title": "Law Firms - Wonderweb Studio",
+    "description": "Featured social preview for Law Firms. Websites, SEO, ads and content for law firms and solo attorneys. Explore a connected plan, clear deliverables and inquiry support from Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/industries--real-estate.png": {
+    "title": "Real Estate Agents - Wonderweb Studio",
+    "description": "Featured social preview for Real Estate Agents. Websites, SEO, ads and content for real estate agents and teams. Explore a connected plan, clear deliverables and inquiry support from Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--columbus.png": {
+    "title": "Columbus - Wonderweb Studio",
+    "description": "Featured social preview for Columbus. Web design, SEO, paid ads and social media for Columbus small businesses. Explore a connected marketing plan delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--charlotte.png": {
+    "title": "Charlotte - Wonderweb Studio",
+    "description": "Featured social preview for Charlotte. Web design, SEO, paid ads and social media for Charlotte small businesses. Explore a connected marketing plan delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--atlanta.png": {
+    "title": "Atlanta - Wonderweb Studio",
+    "description": "Featured social preview for Atlanta. Web design, SEO, paid ads and social media for Atlanta small businesses. Explore a connected marketing plan delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--san-antonio.png": {
+    "title": "San Antonio - Wonderweb Studio",
+    "description": "Featured social preview for San Antonio. Web design, SEO, paid ads and social media for San Antonio small businesses. Explore a connected marketing plan delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--nashville.png": {
+    "title": "Nashville - Wonderweb Studio",
+    "description": "Featured social preview for Nashville. Web design, SEO, paid ads and social media for Nashville small businesses. Explore a connected marketing plan delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--dallas--dentists.png": {
+    "title": "Dentists in Dallas - Wonderweb Studio",
+    "description": "Featured social preview for Dentists in Dallas. Marketing for dental practices in Dallas: paid ads, local SEO and a website built to bring in new-patient appointments. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--dallas--law-firms.png": {
+    "title": "Law Firms in Dallas - Wonderweb Studio",
+    "description": "Featured social preview for Law Firms in Dallas. Marketing for law firms and solo attorneys in Dallas: paid ads, local SEO and a website built to bring in qualified case inquiries. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--dallas--real-estate.png": {
+    "title": "Real Estate Agents in Dallas - Wonderweb Studio",
+    "description": "Featured social preview for Real Estate Agents in Dallas. Marketing for real estate agents and teams in Dallas: paid ads, local SEO and a website built to bring in seller and buyer leads. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--houston--dentists.png": {
+    "title": "Dentists in Houston - Wonderweb Studio",
+    "description": "Featured social preview for Dentists in Houston. Marketing for dental practices in Houston: paid ads, local SEO and a website built to bring in new-patient appointments. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--houston--law-firms.png": {
+    "title": "Law Firms in Houston - Wonderweb Studio",
+    "description": "Featured social preview for Law Firms in Houston. Marketing for law firms and solo attorneys in Houston: paid ads, local SEO and a website built to bring in qualified case inquiries. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--houston--real-estate.png": {
+    "title": "Real Estate Agents in Houston - Wonderweb Studio",
+    "description": "Featured social preview for Real Estate Agents in Houston. Marketing for real estate agents and teams in Houston: paid ads, local SEO and a website built to bring in seller and buyer leads. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--charlotte--dentists.png": {
+    "title": "Dentists in Charlotte - Wonderweb Studio",
+    "description": "Featured social preview for Dentists in Charlotte. Marketing for dental practices in Charlotte: paid ads, local SEO and a website built to bring in new-patient appointments. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--charlotte--law-firms.png": {
+    "title": "Law Firms in Charlotte - Wonderweb Studio",
+    "description": "Featured social preview for Law Firms in Charlotte. Marketing for law firms and solo attorneys in Charlotte: paid ads, local SEO and a website built to bring in qualified case inquiries. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--charlotte--real-estate.png": {
+    "title": "Real Estate Agents in Charlotte - Wonderweb Studio",
+    "description": "Featured social preview for Real Estate Agents in Charlotte. Marketing for real estate agents and teams in Charlotte: paid ads, local SEO and a website built to bring in seller and buyer leads. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--atlanta--dentists.png": {
+    "title": "Dentists in Atlanta - Wonderweb Studio",
+    "description": "Featured social preview for Dentists in Atlanta. Marketing for dental practices in Atlanta: paid ads, local SEO and a website built to bring in new-patient appointments. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--atlanta--law-firms.png": {
+    "title": "Law Firms in Atlanta - Wonderweb Studio",
+    "description": "Featured social preview for Law Firms in Atlanta. Marketing for law firms and solo attorneys in Atlanta: paid ads, local SEO and a website built to bring in qualified case inquiries. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--atlanta--real-estate.png": {
+    "title": "Real Estate Agents in Atlanta - Wonderweb Studio",
+    "description": "Featured social preview for Real Estate Agents in Atlanta. Marketing for real estate agents and teams in Atlanta: paid ads, local SEO and a website built to bring in seller and buyer leads. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--phoenix--dentists.png": {
+    "title": "Dentists in Phoenix - Wonderweb Studio",
+    "description": "Featured social preview for Dentists in Phoenix. Marketing for dental practices in Phoenix: paid ads, local SEO and a website built to bring in new-patient appointments. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--phoenix--law-firms.png": {
+    "title": "Law Firms in Phoenix - Wonderweb Studio",
+    "description": "Featured social preview for Law Firms in Phoenix. Marketing for law firms and solo attorneys in Phoenix: paid ads, local SEO and a website built to bring in qualified case inquiries. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--phoenix--real-estate.png": {
+    "title": "Real Estate Agents in Phoenix - Wonderweb Studio",
+    "description": "Featured social preview for Real Estate Agents in Phoenix. Marketing for real estate agents and teams in Phoenix: paid ads, local SEO and a website built to bring in seller and buyer leads. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/featured/locations--dublin-v2.webp": {
+    "title": "Dublin Web Design & Digital Marketing | Wonderweb Studio",
+    "description": "A folded map with neighborhood blocks, service-area boundary lines and a search lens. Featured cover for Dublin Web Design & Digital Marketing. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--london-v2.webp": {
+    "title": "London Web Design & Digital Marketing | Wonderweb Studio",
+    "description": "A folded map with neighborhood blocks, service-area boundary lines and a search lens. Featured cover for London Web Design & Digital Marketing. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--toronto-v2.webp": {
+    "title": "Toronto Web Design & Digital Marketing | Wonderweb Studio",
+    "description": "A folded map with neighborhood blocks, service-area boundary lines and a search lens. Featured cover for Toronto Web Design & Digital Marketing. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--sydney-v2.webp": {
+    "title": "Sydney Web Design & Digital Marketing | Wonderweb Studio",
+    "description": "A folded map with neighborhood blocks, service-area boundary lines and a search lens. Featured cover for Sydney Web Design & Digital Marketing. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--miami--dentists-v2.webp": {
+    "title": "Dental Marketing in Miami | Wonderweb Studio",
+    "description": "A calm miniature dental practice scene: a reclining dental chair, an oversized toothbrush and a smooth ceramic tooth beside a small appointment calendar and a phone showing a map pin. Featured cover for Dental Marketing in Miami. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--miami--law-firms-v2.webp": {
+    "title": "Law Firm Marketing in Miami | Wonderweb Studio",
+    "description": "A composed miniature law office scene: balanced scales of justice, a stack of case folders, a gavel and a desk phone beside an open laptop with a simple inquiry form shape. Featured cover for Law Firm Marketing in Miami. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--miami--real-estate-v2.webp": {
+    "title": "Real Estate Marketing in Miami | Wonderweb Studio",
+    "description": "A miniature neighborhood of three paper houses with one highlighted by a map pin, a set of house keys and a phone showing a simple home listing card shape. Featured cover for Real Estate Marketing in Miami. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/seo/locations--dublin.png": {
+    "title": "Dublin - Wonderweb Studio",
+    "description": "Featured social preview for Dublin. Web design, SEO, paid ads and social media for Dublin small businesses. Explore a connected marketing plan delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--london.png": {
+    "title": "London - Wonderweb Studio",
+    "description": "Featured social preview for London. Web design, SEO, paid ads and social media for London small businesses. Explore a connected marketing plan delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--toronto.png": {
+    "title": "Toronto - Wonderweb Studio",
+    "description": "Featured social preview for Toronto. Web design, SEO, paid ads and social media for Toronto small businesses. Explore a connected marketing plan delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--sydney.png": {
+    "title": "Sydney - Wonderweb Studio",
+    "description": "Featured social preview for Sydney. Web design, SEO, paid ads and social media for Sydney small businesses. Explore a connected marketing plan delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--miami--dentists.png": {
+    "title": "Dentists in Miami - Wonderweb Studio",
+    "description": "Featured social preview for Dentists in Miami. Marketing for dental practices in Miami: paid ads, local SEO and a website built to bring in new-patient appointments. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--miami--law-firms.png": {
+    "title": "Law Firms in Miami - Wonderweb Studio",
+    "description": "Featured social preview for Law Firms in Miami. Marketing for law firms and solo attorneys in Miami: paid ads, local SEO and a website built to bring in qualified case inquiries. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--miami--real-estate.png": {
+    "title": "Real Estate Agents in Miami - Wonderweb Studio",
+    "description": "Featured social preview for Real Estate Agents in Miami. Marketing for real estate agents and teams in Miami: paid ads, local SEO and a website built to bring in seller and buyer leads. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/featured/industries--med-spas-v2.webp": {
+    "title": "Med Spas Marketing Agency | Wonderweb Studio",
+    "description": "A serene miniature aesthetic clinic scene: a treatment bed with a soft rolled towel, a small skincare bottle and facial roller, a mirror and a phone showing a simple booking calendar shape. Featured cover for Med Spas Marketing Agency. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--miami--med-spas-v2.webp": {
+    "title": "Med Spa Marketing in Miami | Wonderweb Studio",
+    "description": "A serene miniature aesthetic clinic scene: a treatment bed with a soft rolled towel, a small skincare bottle and facial roller, a mirror and a phone showing a simple booking calendar shape. Featured cover for Med Spa Marketing in Miami. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--miami--roofing-v2.webp": {
+    "title": "Roofing Marketing in Miami | Wonderweb Studio",
+    "description": "An elegant miniature neighborhood featuring a roof, an HVAC unit, plumbing tools and a contractor van around a shared marketing brief. Featured cover for Roofing Marketing in Miami. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--miami--bathroom-remodeling-v2.webp": {
+    "title": "Bathroom Remodeling Marketing in Miami | Wonderweb Studio",
+    "description": "An elegant miniature neighborhood featuring a roof, an HVAC unit, plumbing tools and a contractor van around a shared marketing brief. Featured cover for Bathroom Remodeling Marketing in Miami. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--dallas--med-spas-v2.webp": {
+    "title": "Med Spa Marketing in Dallas | Wonderweb Studio",
+    "description": "A serene miniature aesthetic clinic scene: a treatment bed with a soft rolled towel, a small skincare bottle and facial roller, a mirror and a phone showing a simple booking calendar shape. Featured cover for Med Spa Marketing in Dallas. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--dallas--roofing-v2.webp": {
+    "title": "Roofing Marketing in Dallas | Wonderweb Studio",
+    "description": "An elegant miniature neighborhood featuring a roof, an HVAC unit, plumbing tools and a contractor van around a shared marketing brief. Featured cover for Roofing Marketing in Dallas. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--dallas--bathroom-remodeling-v2.webp": {
+    "title": "Bathroom Remodeling Marketing in Dallas | Wonderweb Studio",
+    "description": "An elegant miniature neighborhood featuring a roof, an HVAC unit, plumbing tools and a contractor van around a shared marketing brief. Featured cover for Bathroom Remodeling Marketing in Dallas. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--houston--med-spas-v2.webp": {
+    "title": "Med Spa Marketing in Houston | Wonderweb Studio",
+    "description": "A serene miniature aesthetic clinic scene: a treatment bed with a soft rolled towel, a small skincare bottle and facial roller, a mirror and a phone showing a simple booking calendar shape. Featured cover for Med Spa Marketing in Houston. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--houston--roofing-v2.webp": {
+    "title": "Roofing Marketing in Houston | Wonderweb Studio",
+    "description": "An elegant miniature neighborhood featuring a roof, an HVAC unit, plumbing tools and a contractor van around a shared marketing brief. Featured cover for Roofing Marketing in Houston. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--houston--bathroom-remodeling-v2.webp": {
+    "title": "Bathroom Remodeling Marketing in Houston | Wonderweb Studio",
+    "description": "An elegant miniature neighborhood featuring a roof, an HVAC unit, plumbing tools and a contractor van around a shared marketing brief. Featured cover for Bathroom Remodeling Marketing in Houston. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--charlotte--med-spas-v2.webp": {
+    "title": "Med Spa Marketing in Charlotte | Wonderweb Studio",
+    "description": "A serene miniature aesthetic clinic scene: a treatment bed with a soft rolled towel, a small skincare bottle and facial roller, a mirror and a phone showing a simple booking calendar shape. Featured cover for Med Spa Marketing in Charlotte. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--charlotte--roofing-v2.webp": {
+    "title": "Roofing Marketing in Charlotte | Wonderweb Studio",
+    "description": "An elegant miniature neighborhood featuring a roof, an HVAC unit, plumbing tools and a contractor van around a shared marketing brief. Featured cover for Roofing Marketing in Charlotte. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--charlotte--bathroom-remodeling-v2.webp": {
+    "title": "Bathroom Remodeling Marketing in Charlotte | Wonderweb Studio",
+    "description": "An elegant miniature neighborhood featuring a roof, an HVAC unit, plumbing tools and a contractor van around a shared marketing brief. Featured cover for Bathroom Remodeling Marketing in Charlotte. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--atlanta--med-spas-v2.webp": {
+    "title": "Med Spa Marketing in Atlanta | Wonderweb Studio",
+    "description": "A serene miniature aesthetic clinic scene: a treatment bed with a soft rolled towel, a small skincare bottle and facial roller, a mirror and a phone showing a simple booking calendar shape. Featured cover for Med Spa Marketing in Atlanta. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--atlanta--roofing-v2.webp": {
+    "title": "Roofing Marketing in Atlanta | Wonderweb Studio",
+    "description": "An elegant miniature neighborhood featuring a roof, an HVAC unit, plumbing tools and a contractor van around a shared marketing brief. Featured cover for Roofing Marketing in Atlanta. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--atlanta--bathroom-remodeling-v2.webp": {
+    "title": "Bathroom Remodeling Marketing in Atlanta | Wonderweb Studio",
+    "description": "An elegant miniature neighborhood featuring a roof, an HVAC unit, plumbing tools and a contractor van around a shared marketing brief. Featured cover for Bathroom Remodeling Marketing in Atlanta. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--phoenix--med-spas-v2.webp": {
+    "title": "Med Spa Marketing in Phoenix | Wonderweb Studio",
+    "description": "A serene miniature aesthetic clinic scene: a treatment bed with a soft rolled towel, a small skincare bottle and facial roller, a mirror and a phone showing a simple booking calendar shape. Featured cover for Med Spa Marketing in Phoenix. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--phoenix--roofing-v2.webp": {
+    "title": "Roofing Marketing in Phoenix | Wonderweb Studio",
+    "description": "An elegant miniature neighborhood featuring a roof, an HVAC unit, plumbing tools and a contractor van around a shared marketing brief. Featured cover for Roofing Marketing in Phoenix. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/featured/locations--phoenix--bathroom-remodeling-v2.webp": {
+    "title": "Bathroom Remodeling Marketing in Phoenix | Wonderweb Studio",
+    "description": "An elegant miniature neighborhood featuring a roof, an HVAC unit, plumbing tools and a contractor van around a shared marketing brief. Featured cover for Bathroom Remodeling Marketing in Phoenix. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/editorial/topics/med-spas.webp": {
+    "title": "med spas editorial illustration",
+    "description": "A serene miniature aesthetic clinic scene: a treatment bed with a soft rolled towel, a small skincare bottle and facial roller, a mirror and a phone showing a simple booking calendar shape. Gemini-generated conceptual artwork for Wonderweb Studio.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp"
+  },
+  "/seo/industries--med-spas.png": {
+    "title": "Med Spas - Wonderweb Studio",
+    "description": "Featured social preview for Med Spas. Websites, SEO, ads and content for med spas and aesthetic clinics. Explore a connected plan, clear deliverables and inquiry support from Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--miami--med-spas.png": {
+    "title": "Med Spas in Miami - Wonderweb Studio",
+    "description": "Featured social preview for Med Spas in Miami. Marketing for med spas and aesthetic clinics in Miami: paid ads, local SEO and a website built to bring in consultation bookings. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--miami--roofing.png": {
+    "title": "Roofing in Miami - Wonderweb Studio",
+    "description": "Featured social preview for Roofing in Miami. Marketing for roofing companies in Miami: paid ads, local SEO and a website built to bring in roof inspections and replacement jobs. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--miami--bathroom-remodeling.png": {
+    "title": "Bathroom Remodeling in Miami - Wonderweb Studio",
+    "description": "Featured social preview for Bathroom Remodeling in Miami. Marketing for bathroom remodelers in Miami: paid ads, local SEO and a website built to bring in in-home estimates. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--dallas--med-spas.png": {
+    "title": "Med Spas in Dallas - Wonderweb Studio",
+    "description": "Featured social preview for Med Spas in Dallas. Marketing for med spas and aesthetic clinics in Dallas: paid ads, local SEO and a website built to bring in consultation bookings. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--dallas--roofing.png": {
+    "title": "Roofing in Dallas - Wonderweb Studio",
+    "description": "Featured social preview for Roofing in Dallas. Marketing for roofing companies in Dallas: paid ads, local SEO and a website built to bring in roof inspections and replacement jobs. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--dallas--bathroom-remodeling.png": {
+    "title": "Bathroom Remodeling in Dallas - Wonderweb Studio",
+    "description": "Featured social preview for Bathroom Remodeling in Dallas. Marketing for bathroom remodelers in Dallas: paid ads, local SEO and a website built to bring in in-home estimates. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--houston--med-spas.png": {
+    "title": "Med Spas in Houston - Wonderweb Studio",
+    "description": "Featured social preview for Med Spas in Houston. Marketing for med spas and aesthetic clinics in Houston: paid ads, local SEO and a website built to bring in consultation bookings. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--houston--roofing.png": {
+    "title": "Roofing in Houston - Wonderweb Studio",
+    "description": "Featured social preview for Roofing in Houston. Marketing for roofing companies in Houston: paid ads, local SEO and a website built to bring in roof inspections and replacement jobs. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--houston--bathroom-remodeling.png": {
+    "title": "Bathroom Remodeling in Houston - Wonderweb Studio",
+    "description": "Featured social preview for Bathroom Remodeling in Houston. Marketing for bathroom remodelers in Houston: paid ads, local SEO and a website built to bring in in-home estimates. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--charlotte--med-spas.png": {
+    "title": "Med Spas in Charlotte - Wonderweb Studio",
+    "description": "Featured social preview for Med Spas in Charlotte. Marketing for med spas and aesthetic clinics in Charlotte: paid ads, local SEO and a website built to bring in consultation bookings. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--charlotte--roofing.png": {
+    "title": "Roofing in Charlotte - Wonderweb Studio",
+    "description": "Featured social preview for Roofing in Charlotte. Marketing for roofing companies in Charlotte: paid ads, local SEO and a website built to bring in roof inspections and replacement jobs. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--charlotte--bathroom-remodeling.png": {
+    "title": "Bathroom Remodeling in Charlotte - Wonderweb Studio",
+    "description": "Featured social preview for Bathroom Remodeling in Charlotte. Marketing for bathroom remodelers in Charlotte: paid ads, local SEO and a website built to bring in in-home estimates. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--atlanta--med-spas.png": {
+    "title": "Med Spas in Atlanta - Wonderweb Studio",
+    "description": "Featured social preview for Med Spas in Atlanta. Marketing for med spas and aesthetic clinics in Atlanta: paid ads, local SEO and a website built to bring in consultation bookings. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--atlanta--roofing.png": {
+    "title": "Roofing in Atlanta - Wonderweb Studio",
+    "description": "Featured social preview for Roofing in Atlanta. Marketing for roofing companies in Atlanta: paid ads, local SEO and a website built to bring in roof inspections and replacement jobs. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--atlanta--bathroom-remodeling.png": {
+    "title": "Bathroom Remodeling in Atlanta - Wonderweb Studio",
+    "description": "Featured social preview for Bathroom Remodeling in Atlanta. Marketing for bathroom remodelers in Atlanta: paid ads, local SEO and a website built to bring in in-home estimates. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--phoenix--med-spas.png": {
+    "title": "Med Spas in Phoenix - Wonderweb Studio",
+    "description": "Featured social preview for Med Spas in Phoenix. Marketing for med spas and aesthetic clinics in Phoenix: paid ads, local SEO and a website built to bring in consultation bookings. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--phoenix--roofing.png": {
+    "title": "Roofing in Phoenix - Wonderweb Studio",
+    "description": "Featured social preview for Roofing in Phoenix. Marketing for roofing companies in Phoenix: paid ads, local SEO and a website built to bring in roof inspections and replacement jobs. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/seo/locations--phoenix--bathroom-remodeling.png": {
+    "title": "Bathroom Remodeling in Phoenix - Wonderweb Studio",
+    "description": "Featured social preview for Bathroom Remodeling in Phoenix. Marketing for bathroom remodelers in Phoenix: paid ads, local SEO and a website built to bring in in-home estimates. Delivered remotely by Wonderweb Studio.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
   }
 }

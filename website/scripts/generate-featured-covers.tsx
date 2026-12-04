@@ -26,7 +26,9 @@ function artwork(page:(typeof seoPages)[number]){
  let topic=migratedByPath.get(page.path)?.service||article?.primaryService||article?.related[0]||'';
  if(kind==='services'&&slug)topic=slug;
  else if((kind==='locations'||kind==='industries')&&service)topic=service;
+ else if(kind==='industries'&&slug&&slug in catalog)topic=slug;
  else if(!topic)topic=kind==='locations'?'market-planning':kind==='industries'?'home-services':kind==='resources'||kind==='solutions'?'editorial-library':['terms','privacy-policy','payments'].includes(kind)?'project-agreement':'remote-studio';
+ if(!(topic in catalog)&&kind==='locations'&&service)topic='home-services';
  if(!(topic in catalog))topic='remote-studio';
  return {src:`/editorial/topics/${topic}.webp`,alt:catalog[topic as keyof typeof catalog],concept:true};
 }

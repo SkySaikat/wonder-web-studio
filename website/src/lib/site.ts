@@ -3,6 +3,8 @@ export const site = {
   name: 'Wonderweb Studio',
   url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.wonderwebstudio.com').replace(/\/+$/, ''),
   email: 'info@wonderwebstudio.com',
+  /** Registered legal entity behind the Wonderweb Studio brand. */
+  legal: {name:'Wonder Web Studio LLC',kind:'a New Mexico limited liability company',street:'1209 Mountain Road Pl NE, Ste R',city:'Albuquerque',region:'NM',postal:'87110',country:'US'},
   /** US sales line. Set NEXT_PUBLIC_PHONE (e.g. "+1 (214) 555-0100") to show click-to-call site-wide; blank hides it. */
   phone: (process.env.NEXT_PUBLIC_PHONE || '').trim(),
   description: 'Web design and digital marketing for US small businesses and home-service companies. A fully remote agency serving US clients first and businesses worldwide.',
