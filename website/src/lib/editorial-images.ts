@@ -3,7 +3,6 @@ import {localGrowthArticles} from './local-growth-articles';
 import {serviceGuides} from './service-guides';
 import {blogPhotos} from './blog-photos';
 import {servicePhotos} from './people-photos';
-import artCatalog from '../../scripts/featured-art-catalog.json';
 import type {Article} from './articles';
 /* Gemini-generated conceptual artwork. Prompts and provenance: scripts/editorial-image-prompts.json. */
 export const editorialImages:Record<string,{src:string;alt:string}>={
@@ -115,10 +114,21 @@ export const caseImageKeys:Record<string,string>={
 };
 export const caseImage=(slug:string)=>({src:`/results/${slug}.webp`,alt:'Home-service sector photograph from our approved project library, illustrating the type of service.'});
 
-/** A second image placed inside the article body. Reuses artwork and photography we already have, so no guide needs a new asset for it. */
-export function articleInlineImage(a:Article):{src:string;alt:string;width:number;height:number}|undefined{
- const topic=a.primaryService||a.related[0];
- if(blogPhotos[a.slug]&&topic in artCatalog)return {src:`/editorial/topics/${topic}.webp`,alt:(artCatalog as Record<string,string>)[topic],width:1440,height:810};
- const photo=a.related.map(r=>servicePhotos[r]).find(Boolean);
- return photo?{...photo,width:1200,height:900}:undefined;
+type InlineImage={src:string;alt:string;width:number;height:number;after:number};
+const guideGroups=new Map<string,string[]>();
+for(const a of serviceGuides){const k=a.primaryService||a.related[0];guideGroups.set(k,[...(guideGroups.get(k)||[]),a.slug]);}
+/**
+ * People photographs placed inside the article body. The number follows the length of the piece:
+ * short guides carry only their lead image, longer ones get one or two more. Photos are reused from
+ * guides on the same subject and from the service library, so no new asset is needed.
+ */
+export function articleInlineImages(a:Article):InlineImage[]{
+ const n=a.sections.length;const want=n>=9?2:n>=7?1:0;if(!want)return [];
+ const group=guideGroups.get(a.primaryService||a.related[0])||[];const at=group.indexOf(a.slug);
+ const siblings=at<0?[]:Array.from({length:group.length-1},(_,j)=>group[(at+1+j)%group.length]).filter(s=>blogPhotos[s]).map(s=>({src:`/photos/blog/${s}.webp`,alt:blogPhotos[s],width:1440,height:810}));
+ const library=a.related.map(r=>servicePhotos[r]).filter(Boolean).map(p=>({...p,width:1200,height:900}));
+ const pool=[...siblings,...library].filter((p,i,all)=>all.findIndex(q=>q.src===p.src)===i&&p.src!==editorialImages[a.slug]?.src).slice(0,want);
+ return pool.map((p,i)=>({...p,after:Math.min(n-2,Math.round((i+1)*n/(pool.length+1))-1)}));
 }
+/** Lead image for the article page: the guide's own photograph when it has one. */
+export const articleLeadPhoto=(slug:string)=>blogPhotos[slug]?{src:`/photos/blog/${slug}.webp`,alt:blogPhotos[slug],width:1440,height:810}:undefined;

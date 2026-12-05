@@ -86,3 +86,12 @@ h1.hook-title em{display:block!important;margin-top:.22em!important;font-size:.9
 .inline-link{color:inherit;font-weight:500;text-decoration:underline;text-decoration-color:#2310d5;text-decoration-thickness:1.5px;text-underline-offset:3px;transition:color .2s}
 .inline-link:hover,.inline-link:focus-visible{color:#2310d5}
 .article-inline-image{margin:34px 0 10px}.article-inline-image img{display:block;width:100%;height:auto;border-radius:18px}
+
+/* Booking buttons on blue or dark surfaces switch to white so they never disappear */
+.studio-mega-promo .button.book-button,.lead-guarantee-section .button.book-button,.studio-faq-call .button.book-button,.monthly-featured .button.book-button{background:#fff!important;color:#171717!important;border-color:#fff!important;box-shadow:0 6px 18px #0000002e}
+.studio-mega-promo .button.book-button:hover,.lead-guarantee-section .button.book-button:hover,.studio-faq-call .button.book-button:hover,.monthly-featured .button.book-button:hover{background:#dcff64!important;border-color:#dcff64!important;color:#171717!important}
+/* Journey cards: the whole card is the link */
+.growth-stage{position:relative;cursor:pointer;transition:transform .25s,box-shadow .25s}
+.growth-stage-link:after{content:"";position:absolute;inset:0;z-index:2;border-radius:inherit}
+.growth-stage:hover,.growth-stage:focus-within{transform:translateY(-4px);box-shadow:0 18px 40px #0000001f}
+.growth-stage-link:focus-visible{outline:none}.growth-stage:has(.growth-stage-link:focus-visible){outline:3px solid #2310d5;outline-offset:4px}

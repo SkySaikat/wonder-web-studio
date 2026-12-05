@@ -27,7 +27,7 @@ import {locations} from './locations';
 import {campaignStories} from './projects';
 import {absoluteUrl} from './seo';
 import {autoLinkGroups,segmentsToMarkdown} from './auto-links';
-import {articleInlineImage} from './editorial-images';
+import {articleInlineImages} from './editorial-images';
 import {getPublicSeoPages,seoPages,seoByPath,type SeoPage} from './seo-pages';
 import {serviceDetails} from './service-details';
 import {site,plans,studioCoverageFaq} from './site';
@@ -51,8 +51,8 @@ export function markdownBody(page:SeoPage):string{
  }
  if(kind==='resources'&&slug){
   const a=articles.find(a=>a.slug===slug)!;
-  const linked=autoLinkGroups(a.sections.map(s=>s.body.split(/\n\n+/)),page.path,7,a.sections.flatMap(s=>s.links||[]).map(l=>l.href));const inline=articleInlineImage(a);const inlineAfter=Math.min(2,a.sections.length-1);
-  blocks.push(`Author: Wonderweb Studio editorial team`,decisionMarkdown(slug),sections(a.sections.map((s,i)=>[s.title,linked[i].map(p=>segmentsToMarkdown(p,absoluteUrl)).join('\n\n')+(inline&&i===inlineAfter?`\n\n![${inline.alt}](${absoluteUrl(inline.src)})`:'')+(s.links?.length?'\n\n'+s.links.map(l=>`[${l.label}](${absoluteUrl(l.href)})`).join(' · '):'')])),`## Your next-step checklist\n\n${bullets(a.checklist)}`,faq(a.faqs||[]));
+  const linked=autoLinkGroups(a.sections.map(s=>s.body.split(/\n\n+/)),page.path,7,a.sections.flatMap(s=>s.links||[]).map(l=>l.href));const inline=articleInlineImages(a);
+  blocks.push(`Author: Wonderweb Studio editorial team`,decisionMarkdown(slug),sections(a.sections.map((s,i)=>[s.title,linked[i].map(p=>segmentsToMarkdown(p,absoluteUrl)).join('\n\n')+inline.filter(image=>image.after===i).map(image=>`\n\n![${image.alt}](${absoluteUrl(image.src)})`).join('')+(s.links?.length?'\n\n'+s.links.map(l=>`[${l.label}](${absoluteUrl(l.href)})`).join(' · '):'')])),`## Your next-step checklist\n\n${bullets(a.checklist)}`,faq(a.faqs||[]));
   if(a.sources?.length)blocks.push(`## Further reading\n\n${bullets(a.sources.map(s=>`[${s.title}](${s.url})`))}`);
   blocks.push(`## Related guides\n\n${links(relatedArticles(a).map(a=>`/resources/${a.slug}/`))}`);
   blocks.push(`## Related services\n\n${links(a.related.map(s=>`/services/${s}/`))}`);
