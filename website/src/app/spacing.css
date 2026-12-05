@@ -1,0 +1,34 @@
+/* One spacing scale for the whole site, loaded after the theme files.
+   Steps: 8 · 16 · 24 · 40 · 64 · 96 · 128. Sections breathe on a fluid step; cards get roomier insides. */
+:root{--space-2:8px;--space-3:16px;--space-4:24px;--space-5:40px;--space-6:64px;--space-section:clamp(72px,9vw,128px)}
+.section{padding-block:var(--space-section)}
+.section-heading{margin-bottom:clamp(40px,5vw,64px);gap:clamp(24px,5vw,64px)}
+.section-heading h2,.section h2{line-height:1.12}
+.eyebrow{margin-bottom:var(--space-4)}
+.heading-aside{line-height:1.75}
+.prose p,.section p{line-height:1.72}
+.prose h2{margin-top:var(--space-6)}
+.results-home{padding-top:clamp(56px,6vw,88px)}
+
+/* Cards: more room inside, clearer steps between label, title, copy and action */
+.directory-card{padding:clamp(26px,2.6vw,38px);gap:4px}
+.directory-card h3{margin:var(--space-3) 0 var(--space-2)}
+.monthly-price-card,.price-card{padding:clamp(26px,2.6vw,38px)}
+.related-grid,.value-grid,.blog-grid{gap:clamp(20px,2.4vw,32px)}
+.blog-card{gap:10px}.blog-card h2{margin-top:6px}
+
+/* Journey cards: calm surface, colour kept as one small accent each */
+.growth-stage{background:#fffdf9!important;color:#171717!important;border:1px solid #e3ddd4;padding:clamp(26px,2.6vw,38px)!important}
+.growth-stage-top>span:first-child{padding:7px 13px;border-radius:99px;font-weight:600}
+.growth-stage-lime .growth-stage-top>span:first-child{background:#dcff64}
+.growth-stage-blue .growth-stage-top>span:first-child{background:#2310d5;color:#fff}
+.growth-stage-orange .growth-stage-top>span:first-child{background:#ffd9b8}
+.growth-stage-lilac .growth-stage-top>span:first-child{background:#e3d8fb}
+.growth-stage-photo{margin:var(--space-4) 0 var(--space-4)}
+.growth-stage h3{margin-bottom:var(--space-3)}
+.growth-stage>p{opacity:1;color:#4f4a45!important;margin-bottom:var(--space-4)}
+.growth-stage li,.growth-stage-blue li{border-color:#17171733;padding:7px 12px}
+.growth-stage>a,.growth-stage-blue>a{border-color:#17171726;color:#2310d5}
+.growth-stage ul{gap:8px;margin-bottom:var(--space-4)}
+
+@media(max-width:700px){.section{padding-block:64px}.section-heading{margin-bottom:32px}}

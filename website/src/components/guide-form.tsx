@@ -6,6 +6,7 @@ import {ArrowDown,ArrowUpRight,CheckCircle2,LoaderCircle} from 'lucide-react';
 import type {DownloadGuide as Guide} from '@/lib/guide-landings';
 import {trackEvent} from './analytics';
 import type {} from './inquiry-form';
+import {readAttribution} from '@/lib/attribution';
 
 export function GuideForm({guide}:{guide:Guide}){
   const [status,setStatus]=useState<'idle'|'sending'|'success'>('idle');
@@ -18,9 +19,9 @@ export function GuideForm({guide}:{guide:Guide}){
     event.preventDefault();if(status==='sending')return;setError('');
     if(key&&!token){setError('Please complete the security check.');return;}
     const data=new FormData(event.currentTarget);const field=(name:string)=>String(data.get(name)||'');
-    const params=new URLSearchParams(window.location.search);const utm:Record<string,string>={};
-    for(const name of ['utm_source','utm_medium','utm_campaign'])if(params.get(name))utm[name]=params.get(name)!.slice(0,120);
-    const body={name:field('name'),email:field('email'),website:field('website'),service:`Guide: ${guide.category}`,message:`Requested ${guide.title}. Business goal: ${field('goal')}.`,consent:data.get('consent')==='on',companyFax:field('companyFax'),token,requestId:requestId.current,source:`/guides/${guide.slug}/`,utm,guide:{slug:guide.slug,businessName:field('businessName'),phone:field('phone'),market:field('market'),goal:field('goal')}};
+    const seen=readAttribution();const utm=seen.utm;const width=window.innerWidth;
+    const meta=Object.fromEntries(Object.entries({campaign:`guide-${guide.slug}`.slice(0,120),offer:'Free guide download',pageTitle:document.title.slice(0,200),landingPage:seen.landingPage,referrer:seen.referrer,device:width<700?'mobile':width<1100?'tablet':'desktop',...seen.clickIds}).filter(([,v])=>v));
+    const body={name:field('name'),email:field('email'),website:field('website'),service:`Guide: ${guide.category}`,message:`Requested ${guide.title}. Business goal: ${field('goal')}.`,consent:data.get('consent')==='on',companyFax:field('companyFax'),token,requestId:requestId.current,source:`/guides/${guide.slug}/`,utm,meta,guide:{slug:guide.slug,businessName:field('businessName'),phone:field('phone'),market:field('market'),goal:field('goal')}};
     setStatus('sending');
     try{
       const response=await fetch('/api/inquiry/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:AbortSignal.timeout(55000)});

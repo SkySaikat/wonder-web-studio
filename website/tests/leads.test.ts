@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { leadSchema,deliverLead,leadText } from '../src/lib/leads';
 import { POST } from '../src/app/api/inquiry/route';
 import {addDays,dateInZone,validBookingDate} from '../src/lib/booking';
-const lead={name:'Test Person',email:'test@example.com',website:'example.com',service:'Website design',budget:'',message:'A clearly marked test inquiry for validation.',consent:true as const,companyFax:'',token:'',requestId:'438a6d50-4740-48f8-a438-e84bf6b55e80',source:'/contact/',utm:{utm_source:'test'}};
+const lead={name:'Test Person',email:'test@example.com',website:'example.com',service:'Website design',budget:'',message:'A clearly marked test inquiry for validation.',consent:true as const,companyFax:'',token:'',requestId:'438a6d50-4740-48f8-a438-e84bf6b55e80',source:'/contact/',utm:{utm_source:'test'},meta:{}};
 test('requires valid contact details and explicit inquiry consent',()=>{
   assert.equal(leadSchema.safeParse(lead).success,true);
   for(const invalid of [{...lead,email:'not-an-email'},{...lead,consent:false},{...lead,message:'short'},{...lead,requestId:'not-a-uuid'},{...lead,utm:{email:'private'}}])assert.equal(leadSchema.safeParse(invalid).success,false);
@@ -49,4 +49,12 @@ test('booking window uses the requested time zone and a bounded future period',(
   assert.equal(validBookingDate('2026-11-07','America/Los_Angeles',now),true);
   assert.equal(validBookingDate('2026-11-07','Asia/Dhaka',now),false);
   assert.equal(validBookingDate('2027-11-07','Asia/Dhaka',now),false);
+});
+
+test('lead email says which page, offer and ad produced the lead',()=>{
+  const parsed=leadSchema.parse({...lead,source:'/lp/houston-google-ads/free/',utm:{utm_source:'google',utm_medium:'cpc',utm_campaign:'houston-search',utm_term:'google ads agency houston'},meta:{campaign:'houston-google-ads',topic:'Google Ads Management in Houston',offer:'15 days free',landingPage:'/lp/houston-google-ads/free/',referrer:'https://www.google.com/',device:'mobile',gclid:'test-click-id'}});
+  const text=leadText(parsed);
+  for(const expected of ['Likely channel: Google Ads','Landing page campaign: houston-google-ads','Offer shown: 15 days free','Form submitted on: /lp/houston-google-ads/free/','utm_term: google ads agency houston','Google Ads click ID: test-click-id','Device: mobile'])assert.ok(text.includes(expected),expected);
+  assert.equal(leadSchema.safeParse({...lead,meta:{device:'watch'}}).success,false);
+  assert.equal(leadSchema.safeParse({...lead,utm:{utm_evil:'x'}}).success,false);
 });

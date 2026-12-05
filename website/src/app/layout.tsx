@@ -21,12 +21,14 @@ import './studio-confidence.css';
 import './priority-editorial.css';
 import './lead-capture.css';
 import './growth-hooks.css';
+import './spacing.css';
 import './accessibility.css';
 import {Motion} from '@/components/motion';
 import {BookingProvider} from '@/components/booking';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { Analytics } from '@/components/analytics';
+import {AttributionCapture} from '@/components/attribution-capture';
 import { site,indexable,jsonLd } from '@/lib/site';
 export const metadata:Metadata={metadataBase:new URL(site.url),title:{default:'Wonderweb Studio | Websites, Marketing & Creative',template:'%s | Wonderweb Studio'},description:site.description,robots:{index:indexable,follow:indexable},verification:process.env.GOOGLE_SITE_VERIFICATION?{google:process.env.GOOGLE_SITE_VERIFICATION}:undefined,openGraph:{siteName:site.name,locale:'en_US',type:'website',images:[{url:'/seo/home.png',width:1200,height:630,alt:'Wonderweb Studio - Web design and digital marketing',type:'image/png'}]},twitter:{card:'summary_large_image'},icons:{icon:'/icon.svg'}};
-export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en" data-scroll-behavior="smooth"><body><a className="skip-link" href="#main">Skip to content</a><BookingProvider><Header/><main id="main">{children}</main><Footer/><Analytics/><Motion/></BookingProvider><script type="application/ld+json" dangerouslySetInnerHTML={{__html:jsonLd(organizationGraph())}}/></body></html>}
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en" data-scroll-behavior="smooth"><body><a className="skip-link" href="#main">Skip to content</a><BookingProvider><AttributionCapture/><Header/><main id="main">{children}</main><Footer/><Analytics/><Motion/></BookingProvider><script type="application/ld+json" dangerouslySetInnerHTML={{__html:jsonLd(organizationGraph())}}/></body></html>}

@@ -13,23 +13,23 @@ a>span.small-label,.is-active>span.small-label,.small-label>span{color:#5f6152}
 .contact-aside>.eyebrow,.detail-sidebar>.eyebrow{color:#4f3a66}
 
 /* 2. Minimum readable sizes for real copy */
-.hook-methods li.hook-methods-label,.explorer-step-number,.audit-offer-proof>strong,.studio-plan-badge{font-size:12px!important}
-.eyebrow,.small-label,.studio-kicker,.priority-kicker,.growth-stage-top>span,.guarantee-card-top,.partner-strip-heading{font-size:12px!important;letter-spacing:.08em}
+.hook-methods li.hook-methods-label,.explorer-step-number,.audit-offer-proof>strong,.studio-plan-badge{font-size:14px!important}
+.eyebrow,.small-label,.studio-kicker,.priority-kicker,.growth-stage-top>span,.guarantee-card-top,.partner-strip-heading{font-size:14px!important;letter-spacing:.08em}
 .article-meta,.article-meta span,.scope-note,.pricing-footnote,.hero-footnote,.service-hero-note,.result-context,.proof-context,
 .global-note,.video-note,.consent>span,.form-note,.gallery-count,.breadcrumbs,.breadcrumbs a,.studio-plan-note,.studio-plan-promise,
 .studio-faq-confirmation,.guarantee-card>p,.showcase-caption,.growth-stage ul>li,.campaign-channel,.result-bottom>span,
 .moving-project>span,.client-project-title>span,.reading-step>span,.blog-tools>label,.article-sidebar>span,
-.service-price-summary>a,.studio-option-price>span,.studio-plan-price>span,.motion-toggle>span,.blog-card>.small-label{font-size:12.5px!important}
+.service-price-summary>a,.studio-option-price>span,.studio-plan-price>span,.motion-toggle>span,.blog-card>.small-label{font-size:14.5px!important}
 
 /* 3. Footer: larger, lighter text on the dark background */
-.site-footer a,.site-footer .footer-social-link>span{font-size:13px!important}
-.site-footer h3{font-size:12.5px!important}
-.footer-bottom,.footer-bottom span,.footer-bottom a,.footer-bottom button,.site-footer .worldwide,.footer-legal{font-size:12px!important;color:#c9bdb1!important}
+.site-footer a,.site-footer .footer-social-link>span{font-size:15px!important}
+.site-footer h3{font-size:14.5px!important}
+.footer-bottom,.footer-bottom span,.footer-bottom a,.footer-bottom button,.site-footer .worldwide,.footer-legal{font-size:14px!important;color:#c9bdb1!important}
 
 /* 4. Remaining labels and navigation */
 a>span.small-label,.is-active>span.small-label,.small-label>span{color:#55574a!important}
 .directory-card:not(.dark-card)>.small-label{color:#4d4553!important}
 .home-section-nav a,.all-client-names>a,.studio-faq-email>span,.hero-card-label,.momentum-card>figcaption,.proof-sector,
-.proof-index,.scope-conversation>.scope-note,.plan-comparison th,table th,dl>div>dt{font-size:12.5px!important}
+.proof-index,.scope-conversation>.scope-note,.plan-comparison th,table th,dl>div>dt{font-size:14.5px!important}
 .cta-section .eyebrow{color:#3f2f52!important}
 .cta-section p{color:#463a55!important}
