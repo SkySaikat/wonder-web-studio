@@ -14,14 +14,22 @@ export function Breadcrumbs({items}:{items:{label:string;href?:string}[]}) {
   return <><nav aria-label="Breadcrumb" className="breadcrumbs">{list.map((item,i)=><span key={i}>{i>0?<span aria-hidden="true">/</span>:null}{item.href?<Link href={item.href}>{item.label}</Link>:<span aria-current="page">{item.label}</span>}</span>)}</nav></>;
 }
 /** The "Me and my team…" first line. The outcome is emphasized; an optional keyword line keeps the search phrase above it. */
-export function HookTitle({hook,keyword}:{hook:{lead:string;result:string;methods?:string};keyword?:string}){
- // A short headline, with the "how" shown as tags so the hero stays readable.
+/** Which service page a hero method tag points to. First match wins, so specific phrases come before general ones. */
+const methodLinks:[RegExp,string][]=[
+ [/local services ads/,'local-services-ads'],[/landing page/,'landing-page-design'],[/local seo|google business profile|city pages|neighborhood pages|map listing/,'local-seo'],
+ [/google ads|search campaign/,'google-ads'],[/meta|facebook|instagram/,'meta-ads'],[/review/,'reputation-management'],[/email|follow-up|reminder/,'email-marketing'],
+ [/tracking|testing|page fixes/,'conversion-rate-optimization'],[/structured data|ai tools|clear answers/,'ai-search-optimization'],[/automation|lead routing|reporting that run/,'ai-workflow-automation'],
+ [/posting|social/,'social-media-management'],[/creative|artwork|consistent look|design/,'graphic-design'],[/content|technical fixes|seo/,'seo'],[/website|service pages|pages|photos/,'web-design'],
+];
+const methodHref=(label:string)=>{const slug=methodLinks.find(([test])=>test.test(label.toLowerCase()))?.[1];return slug?`/services/${slug}/`:undefined};
+export function HookTitle({hook,keyword,currentPath}:{hook:{lead:string;result:string;methods?:string};keyword?:string;currentPath?:string}){
+ // A short headline, with the "how" shown as tags that link to the matching service page.
  const method=hook.methods||'';const last=method.lastIndexOf(' and ');
  const methods=(last>-1?[...method.slice(0,last).split(', '),method.slice(last+5)]:method?[method]:[]).map(m=>m.replace(/^(a|an|your) /,'').trim()).filter(Boolean).map(m=>m[0].toUpperCase()+m.slice(1));
- return <>{keyword?<span className="hook-keyword">{keyword}</span>:null}<h1 className="hook-title">{hook.lead} <em>{hook.result}</em></h1>{methods.length?<ul className="hook-methods" aria-label="How we do it"><li className="hook-methods-label">Using</li>{methods.map(m=><li key={m}>{m}</li>)}</ul>:null}</>;
+ return <>{keyword?<span className="hook-keyword">{keyword}</span>:null}<h1 className="hook-title">{hook.lead} <em>{hook.result}</em></h1>{methods.length?<ul className="hook-methods" aria-label="How we do it"><li className="hook-methods-label">Using</li>{methods.map(m=>{const href=methodHref(m);return <li key={m}>{href&&href!==currentPath?<Link href={href}>{m}<ArrowUpRight size={13} aria-hidden="true"/></Link>:<span>{m}</span>}</li>})}</ul>:null}</>;
 }
 export function PageHero({eyebrow,title,description,crumbs,children,featuredPath,hook}:{eyebrow:string;title:string;description:string;crumbs?:{label:string;href?:string}[];children?:ReactNode;featuredPath?:string;hook?:{lead:string;result:string;methods?:string}}) {
-  return <section className={`page-hero ${featuredPath?'page-hero-with-image':''}`}><div className="container">{crumbs?<Breadcrumbs items={crumbs}/>:null}<div className="page-hero-content"><div><Eyebrow>{eyebrow}</Eyebrow>{hook?<HookTitle hook={hook} keyword={title}/>:<h1>{title}</h1>}<p className="hero-description">{description}</p>{children}</div>{featuredPath?<FeaturedImage path={featuredPath} priority/>:null}</div></div></section>;
+  return <section className={`page-hero ${featuredPath?'page-hero-with-image':''}`}><div className="container">{crumbs?<Breadcrumbs items={crumbs}/>:null}<div className="page-hero-content"><div><Eyebrow>{eyebrow}</Eyebrow>{hook?<HookTitle hook={hook} keyword={title} currentPath={featuredPath}/>:<h1>{title}</h1>}<p className="hero-description">{description}</p>{children}</div>{featuredPath?<FeaturedImage path={featuredPath} priority/>:null}</div></div></section>;
 }
 export function CTA({title='Your next chapter starts with a conversation.',text='Tell us where your business is today and where you want it to go. We’ll help you find a useful next step.'}:{title?:string;text?:string}) {
   return <section className="cta-section"><div className="container cta-inner"><div><Eyebrow>LET’S MAKE SOMETHING MATTER</Eyebrow><h2>{title}</h2><p>{text}</p></div><BookCallButton className="cta-circle" icon={false}><ArrowUpRight size={58}/><span>Book a call</span></BookCallButton></div></section>;

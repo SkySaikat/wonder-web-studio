@@ -53,7 +53,7 @@ export const industryHookParts:Record<string,{who:string;method:string;result:st
 
 const hook=(lead:string,result:string,methods?:string):Hook=>({lead,result:`${result}.`,...(methods?{methods}:{})});
 
-export const homeHook:Hook=hook('My team and I do web design and digital marketing for local businesses','that turns searches into booked jobs','a high-converting website, Local Services Ads, Google Ads and Meta campaigns');
+export const homeHook:Hook=hook('My team and I do web design and digital marketing for local businesses','that keeps your phone ringing with booked jobs','a high-converting website, Local Services Ads, Google Ads and Meta campaigns');
 
 export function serviceHook(slug:string,audience?:string):Hook|undefined{
  const p=serviceHookParts[slug];if(!p)return undefined;

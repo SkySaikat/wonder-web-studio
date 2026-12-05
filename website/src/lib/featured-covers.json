@@ -10624,5 +10624,16 @@
     "height": 810,
     "type": "image/webp",
     "signature": "5cc6a290bfcbd41f703127a2dcbd80f53c717a303ab6eb115316e126561d989f"
+  },
+  "/featured/locations--dublin-oh-v2.webp": {
+    "src": "/featured/locations--dublin-oh-v2.webp",
+    "artwork": "/editorial/topics/market-planning.webp",
+    "title": "Dublin, Ohio Web Design & Digital Marketing | Wonderweb Studio",
+    "alt": "Dublin, Ohio Web Design & Digital Marketing. A folded map with neighborhood blocks, service-area boundary lines and a search lens.",
+    "description": "A folded map with neighborhood blocks, service-area boundary lines and a search lens. Featured cover for Dublin, Ohio Web Design & Digital Marketing. Conceptual editorial artwork generated with Gemini; not a client photograph or measured result.",
+    "width": 1440,
+    "height": 810,
+    "type": "image/webp",
+    "signature": "19f872ecc46ced4c3e92efd4eaab47e592b0afb5e985242fd12f052c6ef71ef6"
   }
 }

@@ -49,3 +49,17 @@ h1.hook-title em{display:inline!important;font-size:1em!important;margin:0!impor
 .people-photo-band{padding:0 0 10px}
 .people-photo-wide{margin:0;aspect-ratio:21/9}
 @media(max-width:700px){.people-photo-wide{aspect-ratio:4/3}}
+/* Clickable method tags */
+.hook-methods li{padding:0!important;border:0!important}
+.hook-methods li>a,.hook-methods li>span{display:inline-flex;align-items:center;gap:6px;font-size:13px;line-height:1.2;padding:8px 14px;border-radius:99px;border:1px solid currentColor;transition:background .2s,color .2s,border-color .2s}
+.hook-methods li>a:hover,.hook-methods li>a:focus-visible{background:#2310d5;border-color:#2310d5;color:#fff}
+.hook-methods li.hook-methods-label{padding:0 4px 0 0!important}
+/* Booking is the main action: make it unmistakable */
+.button.book-primary,.header-cta,.floating-book{background:#2310d5!important;color:#fff!important;border-color:#2310d5!important;box-shadow:0 8px 22px #2310d540}
+.button.book-primary{font-size:15px;padding:19px 26px;border-radius:10px}
+.button.book-primary svg,.header-cta svg,.floating-book svg:last-child{background:#dcff64;color:#171717;border-radius:50%;padding:3px;width:22px;height:22px}
+.button.book-primary:hover,.header-cta:hover,.floating-book:hover{background:#190791!important;transform:translateY(-1px)}
+.booking-floating{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.floating-message{background:#fff!important;color:#171717!important;border:1px solid #cfc6bb!important;text-decoration:none}
+@media(prefers-reduced-motion:no-preference){.floating-book{animation:book-pulse 2.8s ease-out infinite}@keyframes book-pulse{0%{box-shadow:0 0 0 0 #2310d570}70%{box-shadow:0 0 0 14px #2310d500}100%{box-shadow:0 0 0 0 #2310d500}}}
+@media(max-width:700px){.floating-message{display:none}}
