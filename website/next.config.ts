@@ -8,6 +8,8 @@ const config: NextConfig = {
   serverExternalPackages: ['nodemailer'],
   outputFileTracingIncludes: {'/*':['./src/data/migrated/*.json'],'/api/guides/*':['./private/guides/*']},
   poweredByHeader: false,
+  // Images are pre-sized WebP files served straight from /public. This keeps them independent of the host's image-optimization quota.
+  images: {unoptimized: true},
   async redirects() {
     return [
       {source:'/resources/local-seo-best-practices-boosting-your-home-improvement-business-with-built-right-digital',destination:'/resources/local-seo-home-improvement-checklist/',permanent:true},
@@ -23,7 +25,7 @@ const config: NextConfig = {
     ];
   },
   async headers() {
-    return [{source:'/:path((?!content/).*)',headers:[
+    return [{source:'/:folder(photos|featured|editorial|work|results|art|seo)/:path*',headers:[{key:'Cache-Control',value:'public, max-age=86400, stale-while-revalidate=604800'}]},{source:'/:path((?!content/).*)',headers:[
       {key:'Link',value:'</llms.txt>; rel="describedby"; type="text/plain"'},
     ]},{ source: '/:path*', headers: [
       ...(isSiteIndexable() ? [] : [{key:'X-Robots-Tag',value:'noindex, nofollow'}]),
