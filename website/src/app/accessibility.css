@@ -1,0 +1,35 @@
+/* Readability pass: secondary text meets WCAG AA contrast (4.5:1) and nothing a visitor needs to read is under 12px.
+   Decorative interface mock-ups inside illustrations are left as drawn. Loaded last so it wins without editing the theme files. */
+
+/* 1. Muted greys on light backgrounds, darkened */
+.breadcrumbs,.breadcrumbs a,.hero-description,.heading-aside,.heading-aside>p,.hero-footnote,.service-hero-note,
+.article-meta,.article-meta span,.article-meta time,.scope-note,.pricing-footnote,.result-context,.proof-context,
+.global-note,.video-note,.video-note a,.geo-proof,.geo-proof a,.client-project>p,.client-project-title>span,
+.intent-table>caption,.hook-methods li.hook-methods-label,.library-intro>p,.momentum-card>figcaption,
+.gallery-count,.consent>span,.consent a,.form-note,.proof-index,.blog-count{color:#5a524b!important;opacity:1!important}
+.scope-card>p,.detail-sidebar>.scope-note,.directory-card:not(.dark-card)>.small-label,.reading-step>span{color:#4d4553!important}
+.why-grid .reveal-ready>p,.journey-grid .reveal-ready>p,.why-grid .reveal-ready>span,.journey-grid .reveal-ready>span{color:#4f463f}
+a>span.small-label,.is-active>span.small-label,.small-label>span{color:#5f6152}
+.contact-aside>.eyebrow,.detail-sidebar>.eyebrow{color:#4f3a66}
+
+/* 2. Minimum readable sizes for real copy */
+.hook-methods li.hook-methods-label,.explorer-step-number,.audit-offer-proof>strong,.studio-plan-badge{font-size:12px!important}
+.eyebrow,.small-label,.studio-kicker,.priority-kicker,.growth-stage-top>span,.guarantee-card-top,.partner-strip-heading{font-size:12px!important;letter-spacing:.08em}
+.article-meta,.article-meta span,.scope-note,.pricing-footnote,.hero-footnote,.service-hero-note,.result-context,.proof-context,
+.global-note,.video-note,.consent>span,.form-note,.gallery-count,.breadcrumbs,.breadcrumbs a,.studio-plan-note,.studio-plan-promise,
+.studio-faq-confirmation,.guarantee-card>p,.showcase-caption,.growth-stage ul>li,.campaign-channel,.result-bottom>span,
+.moving-project>span,.client-project-title>span,.reading-step>span,.blog-tools>label,.article-sidebar>span,
+.service-price-summary>a,.studio-option-price>span,.studio-plan-price>span,.motion-toggle>span,.blog-card>.small-label{font-size:12.5px!important}
+
+/* 3. Footer: larger, lighter text on the dark background */
+.site-footer a,.site-footer .footer-social-link>span{font-size:13px!important}
+.site-footer h3{font-size:12.5px!important}
+.footer-bottom,.footer-bottom span,.footer-bottom a,.footer-bottom button,.site-footer .worldwide,.footer-legal{font-size:12px!important;color:#c9bdb1!important}
+
+/* 4. Remaining labels and navigation */
+a>span.small-label,.is-active>span.small-label,.small-label>span{color:#55574a!important}
+.directory-card:not(.dark-card)>.small-label{color:#4d4553!important}
+.home-section-nav a,.all-client-names>a,.studio-faq-email>span,.hero-card-label,.momentum-card>figcaption,.proof-sector,
+.proof-index,.scope-conversation>.scope-note,.plan-comparison th,table th,dl>div>dt{font-size:12.5px!important}
+.cta-section .eyebrow{color:#3f2f52!important}
+.cta-section p{color:#463a55!important}
