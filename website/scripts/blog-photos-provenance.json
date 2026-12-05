@@ -1,0 +1,399 @@
+{
+  "model": "gemini-3.1-flash-image",
+  "provider": "Google Gemini API",
+  "generated": "2026-12-05",
+  "note": "AI-generated illustrative photography. Not real clients, staff or projects.",
+  "style": "Photorealistic editorial photograph, natural light, shallow depth of field, shot on a 35mm lens, warm and genuine, candid not posed, modern American small-business setting, soft neutral colour palette with a subtle cobalt blue accent in clothing or props. Landscape 16:9. Absolutely no text, letters, numbers, signage, logos, brand names, watermarks or readable screens anywhere in the image; any screen, paper or sticky note shows only blank areas or soft abstract shapes. Realistic hands and faces.",
+  "assets": [
+    {
+      "slug": "business-website-page-architecture",
+      "file": "/photos/blog/business-website-page-architecture.webp",
+      "scene": "A business owner and a designer standing at a wall of blank coloured sticky notes arranged like a site map, one pointing at a note.",
+      "sha256": "a5727ee1ee6397d887786866c0aa379ea67887f7d5dae81fd5713d4b3e8e7acf"
+    },
+    {
+      "slug": "website-wireframes-before-visual-design",
+      "file": "/photos/blog/website-wireframes-before-visual-design.webp",
+      "scene": "A woman reviewing large printed page layouts made only of grey boxes spread on a table, pen in hand, thoughtful.",
+      "sha256": "cdd36a71ea86af7ada21541b079e58c3f2c600502e6df6b9f9180d918d62ad87"
+    },
+    {
+      "slug": "website-project-photo-selection",
+      "file": "/photos/blog/website-project-photo-selection.webp",
+      "scene": "A remodeling contractor and a colleague choosing between printed project photographs laid out on a workbench.",
+      "sha256": "2d174fbddd3bb0ab1e0e0c65c117671d8ff0e5ae81d22b00456fded6e72e3ddc"
+    },
+    {
+      "slug": "website-design-feedback-review-rounds",
+      "file": "/photos/blog/website-design-feedback-review-rounds.webp",
+      "scene": "Two people on a video call seen from behind a laptop, one gesturing while giving feedback, relaxed home office.",
+      "sha256": "895423d3183621fc3f15739db60b5089015f0427024d9cda5a83310372f04adf"
+    },
+    {
+      "slug": "website-navigation-service-business",
+      "file": "/photos/blog/website-navigation-service-business.webp",
+      "scene": "A plumber in a work shirt using a phone one-handed beside his van, scrolling with a focused expression, screen not visible.",
+      "sha256": "e4b662590e103453094a1ef0e4bdab620e61ed28cbac3fe988dffebf73508560"
+    },
+    {
+      "slug": "website-form-email-crm-delivery",
+      "file": "/photos/blog/website-form-email-crm-delivery.webp",
+      "scene": "An office coordinator at a front desk glancing at a phone notification with a smile while a laptop sits open, screens turned away.",
+      "sha256": "e8935ab2b72c4c5f87b20019c3b597feef574b3df707e2e6fc0111d60482e807"
+    },
+    {
+      "slug": "cms-content-model-service-business",
+      "file": "/photos/blog/cms-content-model-service-business.webp",
+      "scene": "A small business employee typing on a laptop at a tidy desk while a colleague leans in to watch and learn.",
+      "sha256": "edd32e7ed59fd0b761233b59c288f678829dd19df42fd0081fdc886cf8cf4623"
+    },
+    {
+      "slug": "website-migration-url-inventory",
+      "file": "/photos/blog/website-migration-url-inventory.webp",
+      "scene": "A man at a desk carefully checking a long printed list with a ruler and highlighter, coffee beside him, no readable text.",
+      "sha256": "ec7bb7026cc097f851be9dcd032c6592da7678168dee64fba13e2a22ee6a1f7f"
+    },
+    {
+      "slug": "website-integration-scope-questions",
+      "file": "/photos/blog/website-integration-scope-questions.webp",
+      "scene": "Three colleagues in a bright meeting room, one drawing connected boxes and arrows on a whiteboard with no words.",
+      "sha256": "63e183a2fddeb79284ec8518db702de87c5b866708ca8b5e89d92754bcb7b058"
+    },
+    {
+      "slug": "website-development-handoff-acceptance",
+      "file": "/photos/blog/website-development-handoff-acceptance.webp",
+      "scene": "A business owner testing a website on a phone and a tablet side by side at a desk, checking items off a clipboard.",
+      "sha256": "ae2f2de9c55ac5725206270761194a154a95f1898f8e732d18d77ed111f3dc2d"
+    },
+    {
+      "slug": "website-incident-response-business-owner",
+      "file": "/photos/blog/website-incident-response-business-owner.webp",
+      "scene": "A worried shop owner on the phone behind the counter, laptop open, hand on forehead, early morning light.",
+      "sha256": "04ad51ffccddc70acc1267e788f0dec560d756af0e635769d36ba799f4f1f030"
+    },
+    {
+      "slug": "quarterly-website-review-priorities",
+      "file": "/photos/blog/quarterly-website-review-priorities.webp",
+      "scene": "A business owner and an advisor seated at a round table reviewing printed charts made of plain bars, calm and focused.",
+      "sha256": "b4aeaa7af86d005724fe0c10f92e32de2badb449eb0ce5d9acf6df5450d4075f"
+    },
+    {
+      "slug": "website-management-report-what-to-read",
+      "file": "/photos/blog/website-management-report-what-to-read.webp",
+      "scene": "A woman reading a printed report with simple unlabeled charts at a kitchen table, glasses on, relaxed.",
+      "sha256": "9fe8cb70935edf7d7a09d2f3dc70068f9a817b4f6173254e3f875aeb5e0db386"
+    },
+    {
+      "slug": "website-account-ownership-access-register",
+      "file": "/photos/blog/website-account-ownership-access-register.webp",
+      "scene": "A business owner holding a set of keys and a small notebook at an office desk, organising things carefully.",
+      "sha256": "2de93628dad97239390b424c1b8c992f448d20aab31d1527aec256bb3a44297f"
+    },
+    {
+      "slug": "seasonal-website-updates-service-business",
+      "file": "/photos/blog/seasonal-website-updates-service-business.webp",
+      "scene": "An HVAC business owner at a desk beside a window showing autumn leaves, planning on a blank wall calendar.",
+      "sha256": "bd233d5a4e7ac63b5ac43442025b273a460ed4cbbb9924ae51600e9e37f3adba"
+    },
+    {
+      "slug": "landing-page-lead-qualification-fields",
+      "file": "/photos/blog/landing-page-lead-qualification-fields.webp",
+      "scene": "A homeowner on a sofa filling in something on a tablet with one finger, calm, living room background.",
+      "sha256": "ee02cb3b7278b010fc5fddd002833eb66f1c6a14ceb51db0f4ea11e3cd686450"
+    },
+    {
+      "slug": "landing-page-traffic-no-inquiries",
+      "file": "/photos/blog/landing-page-traffic-no-inquiries.webp",
+      "scene": "A contractor in an office chair looking puzzled at a laptop, chin on hand, screen turned away from camera.",
+      "sha256": "2750469f8803657d08fcdc635fc13144daed222a25733c7d0177782d900f956b"
+    },
+    {
+      "slug": "service-page-or-campaign-landing-page",
+      "file": "/photos/blog/service-page-or-campaign-landing-page.webp",
+      "scene": "Two marketers comparing two printed page mock-ups made of blank blocks, each holding one up side by side.",
+      "sha256": "899d4d78781161ce1a9391690037460e638e5278b99e4591c5f112b11738ebc6"
+    },
+    {
+      "slug": "landing-page-test-plan-small-budget",
+      "file": "/photos/blog/landing-page-test-plan-small-budget.webp",
+      "scene": "A small business owner sketching two simple alternatives in a notebook at a cafe table, laptop closed beside.",
+      "sha256": "fb117b23b6e48a32cf7b52abf27b4c9cd2ec8699bfc404e181fc61dbd6d65cf0"
+    },
+    {
+      "slug": "landing-page-google-meta-message-match",
+      "file": "/photos/blog/landing-page-google-meta-message-match.webp",
+      "scene": "A woman holding a phone in one hand and looking at a laptop, comparing the two, screens not visible.",
+      "sha256": "9b968bd378fdcc619500c1617a4625c849ba6c3670fcf1a6556f22f7287aef42"
+    },
+    {
+      "slug": "thumbnail-title-pairing-guide",
+      "file": "/photos/blog/thumbnail-title-pairing-guide.webp",
+      "scene": "A video creator at an editing desk leaning back and considering, no computer visible in frame, headphones around neck, a camera on the desk.",
+      "sha256": "4c70d6f71202ac31538a19e110b5e514227183af90bee840b6a3bcda25ce7e1e"
+    },
+    {
+      "slug": "thumbnail-series-brand-system",
+      "file": "/photos/blog/thumbnail-series-brand-system.webp",
+      "scene": "A designer pinning a neat row of small colourful blank cards to a corkboard in a consistent pattern.",
+      "sha256": "895a6c0794c263ac2551bbc641d3d0cf731a02805cebf872aabaf671b1521108"
+    },
+    {
+      "slug": "refresh-old-video-thumbnails",
+      "file": "/photos/blog/refresh-old-video-thumbnails.webp",
+      "scene": "A creator sitting on a studio floor sorting older printed photographs into two piles.",
+      "sha256": "a240c6c747c531e7542664d0ad5233e35ef28cf65318736eba709df67bbc22bf"
+    },
+    {
+      "slug": "thumbnail-testing-brief-and-review",
+      "file": "/photos/blog/thumbnail-testing-brief-and-review.webp",
+      "scene": "Two creators holding up two different printed photos side by side and debating which works better, smiling.",
+      "sha256": "87881379ca2404bbde44c09380503d4e37ddd52353c1e555463819284fedbb19"
+    },
+    {
+      "slug": "thumbnail-production-batch-workflow",
+      "file": "/photos/blog/thumbnail-production-batch-workflow.webp",
+      "scene": "A small content team at a shared table, one with a camera, one with a laptop, one with a tablet, working in flow.",
+      "sha256": "78b4675162dfd24fab29225c7ab2e30ca9e2a96806dc726794750526c983a641"
+    },
+    {
+      "slug": "service-page-keyword-overlap",
+      "file": "/photos/blog/service-page-keyword-overlap.webp",
+      "scene": "A roofer and an office manager looking at two near-identical printed pages side by side on a desk, deciding.",
+      "sha256": "73cc8c4c7b9d261efaabcddc32709a3477464030ec8797411a7c4949ba1f0986"
+    },
+    {
+      "slug": "seo-reporting-business-decisions",
+      "file": "/photos/blog/seo-reporting-business-decisions.webp",
+      "scene": "A business owner in a workshop office pointing at a simple unlabeled upward line chart on a printed sheet.",
+      "sha256": "b333818c9d48f59bf3a048791b1bd3bf55088dde9a1ee6839fe40361dff1b9da"
+    },
+    {
+      "slug": "seo-migration-url-mapping",
+      "file": "/photos/blog/seo-migration-url-mapping.webp",
+      "scene": "A woman drawing lines between two columns of blank cards on a large table, mapping old to new.",
+      "sha256": "69ed7b33833ca9652378d8961d8ebf862aece347374c9faf344e9e12573de97a"
+    },
+    {
+      "slug": "refresh-merge-or-retire-content",
+      "file": "/photos/blog/refresh-merge-or-retire-content.webp",
+      "scene": "An editor sorting printed pages into three trays on a desk, one page in hand.",
+      "sha256": "ebafde95d018bef13e58cf9a95d5b5254bb563ba0f3599b106d8f0a38f0013c9"
+    },
+    {
+      "slug": "indexing-triage-for-service-websites",
+      "file": "/photos/blog/indexing-triage-for-service-websites.webp",
+      "scene": "A technician-minded man at a standing desk with a laptop and notepad, methodically checking, screen turned away.",
+      "sha256": "61a40d0498e846cf0f4c33b1e0e0ee8a16a2197f5b5b4b51a5c2fae80cfd2ec4"
+    },
+    {
+      "slug": "multi-location-local-seo-structure",
+      "file": "/photos/blog/multi-location-local-seo-structure.webp",
+      "scene": "A business owner placing coloured pins on a large plain wall map with no labels, several locations marked.",
+      "sha256": "a0708278a5418a3ce13959fc2b2b80858226b7e37010be31ddde043ade2672fc"
+    },
+    {
+      "slug": "customer-review-request-workflow",
+      "file": "/photos/blog/customer-review-request-workflow.webp",
+      "scene": "A smiling technician handing a small blank card to a happy homeowner at the front door after a job.",
+      "sha256": "291793c43195beeffa6f48986ca828951f6767db740414918a8fb1eb9cb5f9ee"
+    },
+    {
+      "slug": "local-citation-audit",
+      "file": "/photos/blog/local-citation-audit.webp",
+      "scene": "An office manager on a landline phone ticking a checklist on a clipboard, storefront window light behind.",
+      "sha256": "5851b71b0037bf2902279eb9e323677d51d0699da9e9b6101129f628c6767b16"
+    },
+    {
+      "slug": "service-area-pages-with-real-evidence",
+      "file": "/photos/blog/service-area-pages-with-real-evidence.webp",
+      "scene": "A contractor photographing a finished deck with a phone in a suburban backyard on a sunny day.",
+      "sha256": "d569caceca525657ee4d395ab2fd785e9b3df64d6a9c65df70bb4932985e7111"
+    },
+    {
+      "slug": "seasonal-local-seo-planning",
+      "file": "/photos/blog/seasonal-local-seo-planning.webp",
+      "scene": "A landscaper and a colleague planning at a tailgate with a blank calendar pad, early spring garden behind.",
+      "sha256": "4c94e4dfb6b9c0e2bfe0fdfff6cdf9a42148d67b63565516c8862372ca4e915c"
+    },
+    {
+      "slug": "qualified-lead-tracking-google-ads",
+      "file": "/photos/blog/qualified-lead-tracking-google-ads.webp",
+      "scene": "A receptionist with a headset writing a note during a customer call at a bright front desk.",
+      "sha256": "c28a2398172493faa0e8eef0a5b1bca9edc21b94b9320b3415d158cf5e0b070d"
+    },
+    {
+      "slug": "google-ads-budget-by-service",
+      "file": "/photos/blog/google-ads-budget-by-service.webp",
+      "scene": "A business owner dividing small stacks of coins into three groups on a desk next to a calculator with a blank display.",
+      "sha256": "46748598bcb84855ce009a99b6aba119baf8d108d9c3337e5943a116f6cf8d98"
+    },
+    {
+      "slug": "google-search-campaign-launch-checklist",
+      "file": "/photos/blog/google-search-campaign-launch-checklist.webp",
+      "scene": "A marketer and a business owner giving a quick confident handshake over an open laptop, screen away from camera.",
+      "sha256": "d594d34037b3a6a1d083e4d7751d918ab3fb4bc14f26f63617d8b5db5a53ec09"
+    },
+    {
+      "slug": "google-ads-experiment-log",
+      "file": "/photos/blog/google-ads-experiment-log.webp",
+      "scene": "A man writing in a lined notebook beside a laptop in a quiet office, methodical and calm.",
+      "sha256": "58bbbefd396d09fbc4c974956af6b2fe51d7f459ee69d76093c77038d18b4bd9"
+    },
+    {
+      "slug": "google-ads-message-match",
+      "file": "/photos/blog/google-ads-message-match.webp",
+      "scene": "A homeowner standing in a kitchen with a leaking tap in the background, urgently searching on a phone.",
+      "sha256": "a45a9d703e84b6918858725eac0cef257e6b3dd69b1f921a6e9c308a49d3329e"
+    },
+    {
+      "slug": "meta-ad-creative-testing-matrix",
+      "file": "/photos/blog/meta-ad-creative-testing-matrix.webp",
+      "scene": "A creative team arranging a grid of printed lifestyle photographs on a studio wall, one stepping back to look.",
+      "sha256": "339acf9f8fe765422943db9896b88e38f5845e9b151bbfa492aa8758407511fc"
+    },
+    {
+      "slug": "meta-lead-follow-up-workflow",
+      "file": "/photos/blog/meta-lead-follow-up-workflow.webp",
+      "scene": "A remodeling salesperson in a truck cab returning a call with a smile, notepad on the dash.",
+      "sha256": "6012b85c2074d1b6fb5bbd2663e5e365461a64bd1423153d2c8c5a7b600abbbf"
+    },
+    {
+      "slug": "meta-ad-fatigue-diagnosis",
+      "file": "/photos/blog/meta-ad-fatigue-diagnosis.webp",
+      "scene": "A young woman on a train scrolling a phone with a bored, uninterested expression.",
+      "sha256": "cdf7edecc4c76772bed992bf0ffbde659dc36dcb5524ad99ebe2ac09349a29a2"
+    },
+    {
+      "slug": "meta-retargeting-audience-plan",
+      "file": "/photos/blog/meta-retargeting-audience-plan.webp",
+      "scene": "A couple on a sofa in the evening, one showing the other something on a phone, curious.",
+      "sha256": "83876b9ea4f4b03b7b769c5fc6e5d623c65ada4cff972bedb93941da83c4bc8f"
+    },
+    {
+      "slug": "meta-campaign-offer-planning",
+      "file": "/photos/blog/meta-campaign-offer-planning.webp",
+      "scene": "A kitchen remodeler and an office manager discussing at a showroom counter with material samples.",
+      "sha256": "3e3d253e4d57b0b19815dfe5306d9a408506e20db2e873a621cdba1261d3a0e1"
+    },
+    {
+      "slug": "social-media-monthly-report-decisions",
+      "file": "/photos/blog/social-media-monthly-report-decisions.webp",
+      "scene": "A cafe owner and a social media manager reviewing a tablet together at a counter, screen away from camera.",
+      "sha256": "87231761adfbd51a49e2e2c3ca500d08bd7a8e84f5e64b2421defd13089902e0"
+    },
+    {
+      "slug": "social-media-agency-handover-checklist",
+      "file": "/photos/blog/social-media-agency-handover-checklist.webp",
+      "scene": "Two professionals handing over a slim folder across a desk, friendly, laptops closed.",
+      "sha256": "e6640f82a011dcde2df72072753ee82410c1c1b29b1ba6ac1c3f85a4af5f671e"
+    },
+    {
+      "slug": "social-community-management-response-playbook",
+      "file": "/photos/blog/social-community-management-response-playbook.webp",
+      "scene": "A bakery owner replying on a phone with a smile during a quiet moment behind the counter.",
+      "sha256": "43d6ce6606051aee721abdebb7b757d802483a9ce69d357faa4eeefc77d774a0"
+    },
+    {
+      "slug": "social-platform-selection-small-business",
+      "file": "/photos/blog/social-platform-selection-small-business.webp",
+      "scene": "A boutique owner thinking with a phone in hand, standing among shelves, deciding.",
+      "sha256": "c33a23d0175e540ba0d0939c2e505e48ab7c7bfbd5e47719e5d0f98c3be85a92"
+    },
+    {
+      "slug": "social-media-project-photo-collection",
+      "file": "/photos/blog/social-media-project-photo-collection.webp",
+      "scene": "A painter in overalls taking a phone photo of a freshly painted bright room.",
+      "sha256": "0776bbafbcb9d1b7798052fd28f8c290deceaca973a620a038b930699cbdb694"
+    },
+    {
+      "slug": "business-content-brief-template",
+      "file": "/photos/blog/business-content-brief-template.webp",
+      "scene": "A writer and a business owner at a table, the writer taking notes on a pad as the owner explains.",
+      "sha256": "944e26048479110daba98afdb5ffcde29fc5622f0fc969d2da3422bb04d769e6"
+    },
+    {
+      "slug": "content-map-customer-decisions",
+      "file": "/photos/blog/content-map-customer-decisions.webp",
+      "scene": "A strategist arranging blank index cards in a path across a large table, colleague watching.",
+      "sha256": "94843dba8f832bf4bcc67423dc0ef1b9cb9d4e251fbabc50ad1aacaed901255b"
+    },
+    {
+      "slug": "repurpose-guide-into-content-assets",
+      "file": "/photos/blog/repurpose-guide-into-content-assets.webp",
+      "scene": "A content creator at a desk with a printed booklet, a phone on a small tripod and a microphone.",
+      "sha256": "d85060c814cd7e5eb54f52f68d7ddc69865d63e1014c4c23448c315bc4c4da9d"
+    },
+    {
+      "slug": "editorial-fact-checking-business-content",
+      "file": "/photos/blog/editorial-fact-checking-business-content.webp",
+      "scene": "An editor with a red pen reviewing printed pages at a desk, reference books beside her.",
+      "sha256": "1152613c10ec9da45fa9e4b09cfea66a20ccb85c0c2ce226d5096ae6c07e07b4"
+    },
+    {
+      "slug": "case-study-content-evidence-brief",
+      "file": "/photos/blog/case-study-content-evidence-brief.webp",
+      "scene": "A contractor showing before-and-after printed photos to a writer in a site office.",
+      "sha256": "c377f3db1e52cdd3b1172a4b9a034a4cc397fbe12922f93e4e099ccf19a2be10"
+    },
+    {
+      "slug": "cms-editorial-roles-permissions",
+      "file": "/photos/blog/cms-editorial-roles-permissions.webp",
+      "scene": "A manager handing a laptop to a new team member at a shared desk, welcoming gesture.",
+      "sha256": "f529d9679b0167188eb542b44660265c27dc4c12033ac96238259cb3e480c1a9"
+    },
+    {
+      "slug": "content-migration-editorial-quality-checks",
+      "file": "/photos/blog/content-migration-editorial-quality-checks.webp",
+      "scene": "A woman comparing two printed pages side by side on a desk, finger tracing one of them, no laptop or devices in frame.",
+      "sha256": "8b710b5f796397a02355917eb01112a7b51d835b7a3fdb7dfec18b089a775602"
+    },
+    {
+      "slug": "refresh-combine-retire-website-content",
+      "file": "/photos/blog/refresh-combine-retire-website-content.webp",
+      "scene": "A man sorting old binders on an office shelf, holding two and choosing between them.",
+      "sha256": "b388e140460c329cd6878b1fa727dc6d6aaafea04a498427ffb5574d3abfe212"
+    },
+    {
+      "slug": "multilingual-content-publishing-workflow",
+      "file": "/photos/blog/multilingual-content-publishing-workflow.webp",
+      "scene": "Two colleagues of different backgrounds collaborating warmly at one laptop in a bright office, screen away.",
+      "sha256": "cc12c1cd1bc278ab47951a9e1974ef45d34db93e1e9313a9dc12501ea891a6cf"
+    },
+    {
+      "slug": "website-content-request-queue",
+      "file": "/photos/blog/website-content-request-queue.webp",
+      "scene": "A team lead moving a plain blank coloured card across a wooden board with three empty unlabeled columns on an office wall, no writing of any kind.",
+      "sha256": "e459aa4b76e7cdd5f4f357e30e27a82b2c42dc3aa57e6e4beabbd95d939802d9"
+    },
+    {
+      "slug": "graphic-design-brief-business-project",
+      "file": "/photos/blog/graphic-design-brief-business-project.webp",
+      "scene": "A cafe owner explaining an idea with hand gestures to a designer who is sketching simple shapes.",
+      "sha256": "3f999c659e902e395a26fea985c1236455390c9cc9b13e394c6bb92dcf4ef450"
+    },
+    {
+      "slug": "constructive-design-feedback-process",
+      "file": "/photos/blog/constructive-design-feedback-process.webp",
+      "scene": "A designer and a client looking at printed colour layouts with abstract shapes, the client pointing kindly.",
+      "sha256": "ebaa754d4d3ad28eaa4e57d1ccbf9e5c6df8f84685343904ae752703d45d0874"
+    },
+    {
+      "slug": "design-files-digital-print-handoff",
+      "file": "/photos/blog/design-files-digital-print-handoff.webp",
+      "scene": "A print shop worker and a designer checking a large colour proof sheet of abstract shapes at a counter.",
+      "sha256": "75906bcaa3d5ee0826a3db0cbb5ca67d079d26e0626c17df47c3afeb49902df3"
+    },
+    {
+      "slug": "campaign-creative-asset-matrix",
+      "file": "/photos/blog/campaign-creative-asset-matrix.webp",
+      "scene": "A marketer laying out blank cards of different sizes and shapes in rows on a table.",
+      "sha256": "8eb739de8c14f6d3897fc137b2ed4d76e64e640b852d8ee6975f4f4ba37e374b"
+    },
+    {
+      "slug": "readable-accessible-brand-graphics",
+      "file": "/photos/blog/readable-accessible-brand-graphics.webp",
+      "scene": "An older man with glasses reading a colourful blank-shaped brochure held at arm’s length, daylight.",
+      "sha256": "b3be3138271cb8a0ea047fe52e293ca7b134cf63b1ed9e107c6ec9d903fa0952"
+    }
+  ]
+}

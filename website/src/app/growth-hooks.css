@@ -63,3 +63,26 @@ h1.hook-title em{display:inline!important;font-size:1em!important;margin:0!impor
 .floating-message{background:#fff!important;color:#171717!important;border:1px solid #cfc6bb!important;text-decoration:none}
 @media(prefers-reduced-motion:no-preference){.floating-book{animation:book-pulse 2.8s ease-out infinite}@keyframes book-pulse{0%{box-shadow:0 0 0 0 #2310d570}70%{box-shadow:0 0 0 14px #2310d500}100%{box-shadow:0 0 0 0 #2310d500}}}
 @media(max-width:700px){.floating-message{display:none}}
+
+/* Hero headline: more air between lines, and the italic result on its own line */
+h1.hook-title{line-height:1.16!important;letter-spacing:-.03em!important;max-width:16em}
+h1.hook-title em{display:block!important;margin-top:.22em!important;font-size:.9em!important;line-height:1.18!important;letter-spacing:-.01em!important}
+.hero-copy h1.hook-title{font-size:clamp(36px,3.8vw,58px)!important;line-height:1.14!important;max-width:14em;margin-bottom:26px}
+.hero-copy h1.hook-title em{font-size:.92em!important}
+.hook-keyword{margin-bottom:18px}
+@media(max-width:700px){h1.hook-title,.hero-copy h1.hook-title{font-size:32px!important;line-height:1.18!important}}
+/* One action colour: every booking button is cobalt, so "where do I click" has one answer */
+.button.book-button{background:#2310d5!important;color:#fff!important;border-color:#2310d5!important;box-shadow:0 6px 18px #2310d533}
+.button.book-button:hover{background:#190791!important;border-color:#190791!important}
+.cta-circle{background:#2310d5!important;color:#fff!important;border-color:#2310d5!important}
+.booking-band{background:#f6f3ee;border-block:1px solid #e2dcd3;padding:44px 0;color:#171717}
+.booking-band-inner{display:flex;align-items:center;justify-content:space-between;gap:40px}
+.booking-band h2{font-size:clamp(24px,2.4vw,34px);line-height:1.2;margin:0 0 8px;color:#171717}
+.booking-band p{margin:0;max-width:560px;font-size:16px;line-height:1.6;color:#4c4a45}
+.booking-band-actions{display:flex;align-items:center;gap:22px;flex-shrink:0}
+.booking-band .quiet-link{color:#171717;text-decoration:underline;text-underline-offset:4px;font-size:14px}
+@media(max-width:800px){.booking-band-inner{flex-direction:column;align-items:flex-start;gap:22px}.booking-band-actions{flex-wrap:wrap}}
+/* Links inside body copy */
+.inline-link{color:inherit;font-weight:500;text-decoration:underline;text-decoration-color:#2310d5;text-decoration-thickness:1.5px;text-underline-offset:3px;transition:color .2s}
+.inline-link:hover,.inline-link:focus-visible{color:#2310d5}
+.article-inline-image{margin:34px 0 10px}.article-inline-image img{display:block;width:100%;height:auto;border-radius:18px}

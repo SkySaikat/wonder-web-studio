@@ -8,7 +8,7 @@ import {InquiryForm} from './inquiry-form';
 import {addDays,bookingDateLabel,dateInZone,timeLabel,validBookingDate} from '@/lib/booking';
 import type {BookingRequest} from '@/lib/booking';
 const BookingContext=createContext<((service?:string)=>void)|null>(null);
-export function BookCallButton({children='Book a call',className='button',service,icon=true,onOpen}:{children?:ReactNode;className?:string;service?:string;icon?:boolean;onOpen?:()=>void}){const open=useContext(BookingContext);return <button type="button" className={className} onClick={()=>{onOpen?.();open?.(service)}}>{children}{icon?<ArrowUpRight size={17}/>:null}</button>}
+export function BookCallButton({children='Book a call',className='button',service,icon=true,onOpen}:{children?:ReactNode;className?:string;service?:string;icon?:boolean;onOpen?:()=>void}){const open=useContext(BookingContext);return <button type="button" className={className==='button'?'button book-button':className} onClick={()=>{onOpen?.();open?.(service)}}>{children}{icon?<ArrowUpRight size={17}/>:null}</button>}
 const commonZones=['UTC','America/New_York','America/Chicago','America/Denver','America/Los_Angeles','America/Toronto','Europe/London','Europe/Berlin','Asia/Dhaka','Asia/Dubai','Asia/Kolkata','Asia/Singapore','Australia/Sydney'];
 function BookingPicker({onSelect}:{onSelect:(slot:BookingRequest)=>void}){
  const[zone,setZone]=useState('UTC');const[zones,setZones]=useState(commonZones);const[month,setMonth]=useState('');const[date,setDate]=useState('');const[time,setTime]=useState('');const[error,setError]=useState('');

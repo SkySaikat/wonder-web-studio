@@ -34,6 +34,10 @@ export function PageHero({eyebrow,title,description,crumbs,children,featuredPath
 export function CTA({title='Your next chapter starts with a conversation.',text='Tell us where your business is today and where you want it to go. We’ll help you find a useful next step.'}:{title?:string;text?:string}) {
   return <section className="cta-section"><div className="container cta-inner"><div><Eyebrow>LET’S MAKE SOMETHING MATTER</Eyebrow><h2>{title}</h2><p>{text}</p></div><BookCallButton className="cta-circle" icon={false}><ArrowUpRight size={58}/><span>Book a call</span></BookCallButton></div></section>;
 }
+/** A calm, single-purpose strip between long sections so the next step is never far away. */
+export function BookingBand({title='Want this working for your business?',text='Start with a free 30-minute call. We look at your website and your market, and you leave with a clear next step.'}:{title?:string;text?:string}){
+  return <section className="booking-band"><div className="container booking-band-inner"><div><h2>{title}</h2><p>{text}</p></div><div className="booking-band-actions"><BookCallButton className="button book-primary">Book a free call</BookCallButton><Link className="quiet-link" href="/contact/#message">Or send us a message</Link></div></div></section>;
+}
 export function FAQ({items}:{items:[string,string][]}) {
   return <><script type="application/ld+json" data-faq-schema dangerouslySetInnerHTML={{__html:jsonLd({'@context':'https://schema.org','@type':'FAQPage',mainEntity:items.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))})}}/><div className="faq-list">{items.map(([q,a])=><details key={q}><summary>{q}<Plus size={20}/></summary><p>{a}</p></details>)}</div></>;
 }

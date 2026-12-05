@@ -31,7 +31,7 @@ test('every original service cluster contains six substantial, distinct, linked 
   for(const s of a.related)assert.ok(services.some(v=>v.slug===s),`${a.slug}: ${s}`);
   assert.ok(editorialImages[a.slug].alt.length>20);
   const md=pageMarkdown(seoByPath.get(`/resources/${a.slug}/`)!);
-  assert.ok(md.includes(a.sections[0].body));assert.ok(md.includes(`/services/${a.primaryService}/`));assert.ok(md.includes('/pricing/'));
+  assert.ok(md.replace(/(?<!!)\[([^\]]+)\]\([^)]+\)/g,'$1').includes(a.sections[0].body));assert.ok(md.includes(`/services/${a.primaryService}/`));assert.ok(md.includes('/pricing/'));
  }
  assert.equal(counts.size,13);for(const [s,n]of counts)assert.equal(n,6,s);
  assert.equal(new Set(articles.map(a=>a.slug)).size,articles.length);

@@ -1,10 +1,14 @@
 import {featuredImagePath} from './featured-path';
 import {localGrowthArticles} from './local-growth-articles';
 import {serviceGuides} from './service-guides';
+import {blogPhotos} from './blog-photos';
+import {servicePhotos} from './people-photos';
+import artCatalog from '../../scripts/featured-art-catalog.json';
+import type {Article} from './articles';
 /* Gemini-generated conceptual artwork. Prompts and provenance: scripts/editorial-image-prompts.json. */
 export const editorialImages:Record<string,{src:string;alt:string}>={
   ...Object.fromEntries(localGrowthArticles.map(a=>[a.slug,{src:featuredImagePath(`/resources/${a.slug}/`),alt:`Planning diagram: ${a.seoTitle||a.title}`} ])),
-  ...Object.fromEntries(serviceGuides.map(a=>[a.slug,{src:featuredImagePath(`/resources/${a.slug}/`),alt:`Wonderweb Studio field guide: ${a.seoTitle||a.title}`}])),
+  ...Object.fromEntries(serviceGuides.map(a=>[a.slug,blogPhotos[a.slug]?{src:`/photos/blog/${a.slug}.webp`,alt:blogPhotos[a.slug]}:{src:featuredImagePath(`/resources/${a.slug}/`),alt:`Wonderweb Studio field guide: ${a.seoTitle||a.title}`}])),
   "google-ads-cost-home-services": {
     "src": "/editorial/google-ads-cost-home-services.webp",
     "alt": "Home-service advertising budget illustrated with a house, search panel and budget dial."
@@ -110,3 +114,11 @@ export const caseImageKeys:Record<string,string>={
  "remodeling-search-two-year-results":"case-remodeling-two-year-search"
 };
 export const caseImage=(slug:string)=>({src:`/results/${slug}.webp`,alt:'Home-service sector photograph from our approved project library, illustrating the type of service.'});
+
+/** A second image placed inside the article body. Reuses artwork and photography we already have, so no guide needs a new asset for it. */
+export function articleInlineImage(a:Article):{src:string;alt:string;width:number;height:number}|undefined{
+ const topic=a.primaryService||a.related[0];
+ if(blogPhotos[a.slug]&&topic in artCatalog)return {src:`/editorial/topics/${topic}.webp`,alt:(artCatalog as Record<string,string>)[topic],width:1440,height:810};
+ const photo=a.related.map(r=>servicePhotos[r]).find(Boolean);
+ return photo?{...photo,width:1200,height:900}:undefined;
+}

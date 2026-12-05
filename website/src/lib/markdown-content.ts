@@ -26,6 +26,8 @@ import {locationServiceBriefs} from './location-service-briefs';
 import {locations} from './locations';
 import {campaignStories} from './projects';
 import {absoluteUrl} from './seo';
+import {autoLinkGroups,segmentsToMarkdown} from './auto-links';
+import {articleInlineImage} from './editorial-images';
 import {getPublicSeoPages,seoPages,seoByPath,type SeoPage} from './seo-pages';
 import {serviceDetails} from './service-details';
 import {site,plans,studioCoverageFaq} from './site';
@@ -49,16 +51,18 @@ export function markdownBody(page:SeoPage):string{
  }
  if(kind==='resources'&&slug){
   const a=articles.find(a=>a.slug===slug)!;
-  blocks.push(`Author: Wonderweb Studio editorial team`,decisionMarkdown(slug),sections(a.sections.map(s=>[s.title,s.body+(s.links?.length?'\n\n'+s.links.map(l=>`[${l.label}](${absoluteUrl(l.href)})`).join(' · '):'')])),`## Your next-step checklist\n\n${bullets(a.checklist)}`,faq(a.faqs||[]));
+  const linked=autoLinkGroups(a.sections.map(s=>s.body.split(/\n\n+/)),page.path,7,a.sections.flatMap(s=>s.links||[]).map(l=>l.href));const inline=articleInlineImage(a);const inlineAfter=Math.min(2,a.sections.length-1);
+  blocks.push(`Author: Wonderweb Studio editorial team`,decisionMarkdown(slug),sections(a.sections.map((s,i)=>[s.title,linked[i].map(p=>segmentsToMarkdown(p,absoluteUrl)).join('\n\n')+(inline&&i===inlineAfter?`\n\n![${inline.alt}](${absoluteUrl(inline.src)})`:'')+(s.links?.length?'\n\n'+s.links.map(l=>`[${l.label}](${absoluteUrl(l.href)})`).join(' · '):'')])),`## Your next-step checklist\n\n${bullets(a.checklist)}`,faq(a.faqs||[]));
   if(a.sources?.length)blocks.push(`## Further reading\n\n${bullets(a.sources.map(s=>`[${s.title}](${s.url})`))}`);
   blocks.push(`## Related guides\n\n${links(relatedArticles(a).map(a=>`/resources/${a.slug}/`))}`);
   blocks.push(`## Related services\n\n${links(a.related.map(s=>`/services/${s}/`))}`);
  }
  if(kind==='services'&&slug){
   const s=services.find(s=>s.slug===slug)!;const d=serviceDetails[slug];
-  blocks.push(s.intro,`![${serviceVisual(slug).alt}](${absoluteUrl(serviceVisual(slug).src)})`,sections(s.sections.map(s=>[s.title,s.body])),`## Deliverables\n\n${bullets(s.deliverables)}`);
+  const linkedService=autoLinkGroups([[d?.fit||'',d?.outcome||''],...s.sections.map(x=>[x.body])],page.path,5);
+  blocks.push(s.intro,`![${serviceVisual(slug).alt}](${absoluteUrl(serviceVisual(slug).src)})`,sections(s.sections.map((x,i)=>[x.title,segmentsToMarkdown(linkedService[i+1][0],absoluteUrl)])),`## Deliverables\n\n${bullets(s.deliverables)}`);
   blocks.push(`## Guides to ${s.title}\n\n${links(serviceReading(slug).map(a=>`/resources/${a.slug}/`))}`,`## Industry reading\n\n${links(serviceArchiveReading(slug).map(a=>a.path))}`,`## Pricing\n\n[Review starting prices, scope and payment options](${absoluteUrl('/pricing/')})`);
-  if(d)blocks.push(`## Who this is for\n\n${d.fit}\n\n${d.outcome}`,sections(d.steps),sections(d.checks),`## Inputs\n\n${bullets(d.inputs)}`,`## Measurement\n\n${bullets(d.metrics)}`,faq([...s.faq,...d.faq,...(guaranteeServices.has(slug)?[leadGuaranteeFaq]:[])].filter(([question],index,items)=>items.findIndex(([candidate])=>candidate===question)===index)));
+  if(d)blocks.push(`## Who this is for\n\n${segmentsToMarkdown(linkedService[0][0],absoluteUrl)}\n\n${segmentsToMarkdown(linkedService[0][1],absoluteUrl)}`,sections(d.steps),sections(d.checks),`## Inputs\n\n${bullets(d.inputs)}`,`## Measurement\n\n${bullets(d.metrics)}`,faq([...s.faq,...d.faq,...(guaranteeServices.has(slug)?[leadGuaranteeFaq]:[])].filter(([question],index,items)=>items.findIndex(([candidate])=>candidate===question)===index)));
  }
  if(kind==='locations'&&slug){
   const l=locations.find(l=>l.slug===slug)!;const brief=marketBriefs[slug];
